@@ -3,6 +3,7 @@ package org.uniprot.cv.xdb;
 import org.uniprot.core.cv.xdb.UniProtDatabaseAttribute;
 import org.uniprot.core.cv.xdb.UniProtDatabaseCategory;
 import org.uniprot.core.cv.xdb.UniProtDatabaseDetail;
+import org.uniprot.core.cv.xdb.UniProtDatabaseUriLinks;
 import org.uniprot.core.util.Utils;
 import org.uniprot.core.util.property.Property;
 import org.uniprot.cv.common.AbstractFileReader;
@@ -75,7 +76,7 @@ public enum UniProtDatabaseTypes {
                     String name = item.getString("name");
                     String displayName = item.getString("displayName");
                     String category = item.getString("category");
-                    String uriLink = item.getString("uriLink");
+                    UniProtDatabaseUriLinks uriLinks = parseUriLinks(item);
                     String uniProtDataTypeString = item.optString("uniProtDataTypes", "UNIPROTKB");
                     List<String> uniProtDataTypes = Arrays.asList(uniProtDataTypeString.split(",", -1));
 
@@ -106,7 +107,7 @@ public enum UniProtDatabaseTypes {
                                     name,
                                     displayName,
                                     UniProtDatabaseCategory.typeOf(category),
-                                    uriLink,
+                                    uriLinks,
                                     attributes,
                                     isImplicit,
                                     linkedReason,
@@ -119,6 +120,12 @@ public enum UniProtDatabaseTypes {
         uniProtKBDbTypeMap =
                 uniProtKBDbTypes.stream()
                         .collect(Collectors.toMap(UniProtDatabaseDetail::getName, val -> val));
+    }
+
+    static UniProtDatabaseUriLinks parseUriLinks(Property item) {
+        Property links = item.getProperty("uriLinks");
+        return new UniProtDatabaseUriLinks(
+                links.getString("uniprotKb"), links.getString("publications"));
     }
 
     private void addToDbCollection(String dt, UniProtDatabaseDetail xdbType) {

@@ -318,7 +318,7 @@ class PropertyObjectTest {
         assertTrue(
                 jsonArray.getInt(0) == 0 && jsonArray.getInt(1) == 1 && jsonArray.getInt(2) == 2,
                 "opt arrayKey should be JSONArray");
-        PropertyObject jsonObjectInner = jsonObject.getJSONObject("objectKey");
+        PropertyObject jsonObjectInner = jsonObject.getProperty("objectKey");
         assertEquals("myVal", jsonObjectInner.get("myKey"), "objectKey should be PropertyObject");
     }
 
@@ -500,13 +500,13 @@ class PropertyObjectTest {
             assertEquals("JSONObject[\"stringKey\"] is not a JSONArray.", e.getMessage());
         }
         try {
-            jsonObject.getJSONObject("nonKey");
+            jsonObject.getProperty("nonKey");
             fail("Expected an exception");
         } catch (PropertyException e) {
             assertEquals("JSONObject[\"nonKey\"] not found.", e.getMessage());
         }
         try {
-            jsonObject.getJSONObject("stringKey");
+            jsonObject.getProperty("stringKey");
             fail("Expected an exception");
         } catch (PropertyException e) {
             assertEquals("JSONObject[\"stringKey\"] is not a JSONObject.", e.getMessage());

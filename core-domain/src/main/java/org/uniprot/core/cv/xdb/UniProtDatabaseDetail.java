@@ -15,7 +15,7 @@ public class UniProtDatabaseDetail implements Serializable {
     private String displayName;
     private UniProtDatabaseCategory category;
     private List<String> uniProtDataTypes;
-    private String uriLink;
+    private UniProtDatabaseUriLinks uriLinks;
     private List<UniProtDatabaseAttribute> attributes;
 
     private boolean implicit = false;
@@ -32,7 +32,7 @@ public class UniProtDatabaseDetail implements Serializable {
             String name,
             String displayName,
             UniProtDatabaseCategory category,
-            String uriLink,
+            UniProtDatabaseUriLinks uriLinks,
             List<UniProtDatabaseAttribute> attributes,
             boolean implicit,
             String linkedReason,
@@ -41,7 +41,7 @@ public class UniProtDatabaseDetail implements Serializable {
                 name,
                 displayName,
                 category,
-                uriLink,
+                uriLinks,
                 attributes,
                 implicit,
                 linkedReason,
@@ -53,20 +53,30 @@ public class UniProtDatabaseDetail implements Serializable {
             String name,
             String displayName,
             UniProtDatabaseCategory category,
-            String uriLink,
+            UniProtDatabaseUriLinks uriLinks,
             List<UniProtDatabaseAttribute> attributes,
             boolean implicit,
             String linkedReason,
             String idMappingName,
             String type) {
-        this(name, displayName, category, uriLink, attributes, implicit, linkedReason, idMappingName, type, List.of());
+        this(
+                name,
+                displayName,
+                category,
+                uriLinks,
+                attributes,
+                implicit,
+                linkedReason,
+                idMappingName,
+                type,
+                List.of());
     }
 
     public UniProtDatabaseDetail(
             String name,
             String displayName,
             UniProtDatabaseCategory category,
-            String uriLink,
+            UniProtDatabaseUriLinks uriLinks,
             List<UniProtDatabaseAttribute> attributes,
             boolean implicit,
             String linkedReason,
@@ -77,7 +87,7 @@ public class UniProtDatabaseDetail implements Serializable {
         this.name = name;
         this.displayName = displayName;
         this.category = category;
-        this.uriLink = uriLink;
+        this.uriLinks = uriLinks;
 
         this.implicit = implicit;
         this.linkedReason = linkedReason;
@@ -101,8 +111,8 @@ public class UniProtDatabaseDetail implements Serializable {
         return category;
     }
 
-    public String getUriLink() {
-        return uriLink;
+    public UniProtDatabaseUriLinks getUriLinks() {
+        return uriLinks;
     }
 
     public List<UniProtDatabaseAttribute> getAttributes() {
@@ -136,7 +146,7 @@ public class UniProtDatabaseDetail implements Serializable {
                 this.category,
                 this.displayName,
                 this.name,
-                this.uriLink,
+                this.uriLinks,
                 this.implicit,
                 this.linkedReason,
                 this.idMappingName,
@@ -156,7 +166,7 @@ public class UniProtDatabaseDetail implements Serializable {
                 && Objects.equals(this.category, other.category)
                 && Objects.equals(this.displayName, other.displayName)
                 && Objects.equals(this.name, other.name)
-                && Objects.equals(this.uriLink, other.uriLink)
+                && Objects.equals(this.uriLinks, other.uriLinks)
                 && Objects.equals(this.implicit, other.implicit)
                 && Objects.equals(this.linkedReason, other.linkedReason)
                 && Objects.equals(this.idMappingName, other.idMappingName)

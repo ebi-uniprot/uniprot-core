@@ -73,7 +73,7 @@ public class CrossReferenceValidator {
                             dbXRef.getCategory(), dbTypeDetail.getCategory().getDisplayName()));
         }
 
-        String urlLink = dbTypeDetail.getUriLink().replace("%value", "%s");
+        String urlLink = dbTypeDetail.getUriLinks().uniprotKb().replace("%value", "%s");
 
         if (!Objects.equals(dbXRef.getDbUrl(), urlLink)) {
             mismatches.add(getMismatchPair(dbXRef.getDbUrl(), urlLink));
