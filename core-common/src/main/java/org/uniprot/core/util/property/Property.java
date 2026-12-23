@@ -7,6 +7,8 @@ public interface Property {
 
     String optString(String key, String defaultValue);
 
+    Property getProperty(String key);
+
     List<Property> getProperties(String key);
 
     static List<Property> parseJsonArray(String jsonArray) {

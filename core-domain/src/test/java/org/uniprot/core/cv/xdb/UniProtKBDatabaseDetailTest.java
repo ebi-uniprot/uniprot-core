@@ -15,7 +15,7 @@ class UniProtKBDatabaseDetailTest {
     private String name;
     private String displayName;
     private UniProtDatabaseCategory category;
-    private String uriLink;
+    private UniProtDatabaseUriLinks uriLinks;
     private List<UniProtDatabaseAttribute> attributes;
     private String idMappingName;
     private String type;
@@ -26,13 +26,13 @@ class UniProtKBDatabaseDetailTest {
         this.name = "name-" + random;
         this.displayName = "displayName-" + random;
         this.category = UniProtDatabaseCategory.CHEMISTRY;
-        this.uriLink = "uriLink-" + random;
+        this.uriLinks = new UniProtDatabaseUriLinks("uniprotKb-" + random, "publications-" + random);
         this.attributes =
                 IntStream.range(0, 3)
                         .mapToObj(
                                 i ->
                                         UniProtKBDatabaseAttributeTest.createDBXRefTypeAttribute(
-                                                this.name, this.displayName, this.uriLink))
+                                                this.name, this.displayName, "attribute-" + random))
                         .collect(Collectors.toList());
         this.idMappingName = "idMappingName-" + random;
         this.type = "type-" + random;
@@ -45,7 +45,7 @@ class UniProtKBDatabaseDetailTest {
         assertEquals(this.name, dbType.getName());
         assertEquals(this.displayName, dbType.getDisplayName());
         assertEquals(this.category, dbType.getCategory());
-        assertEquals(this.uriLink, dbType.getUriLink());
+        assertEquals(this.uriLinks, dbType.getUriLinks());
         assertEquals(1, dbType.getAttributes().size());
         assertEquals("Description", dbType.getAttributes().get(0).getName());
         assertEquals("description", dbType.getAttributes().get(0).getXmlTag());
@@ -60,7 +60,7 @@ class UniProtKBDatabaseDetailTest {
         assertEquals(this.name, dbType.getName());
         assertEquals(this.displayName, dbType.getDisplayName());
         assertEquals(this.category, dbType.getCategory());
-        assertEquals(this.uriLink, dbType.getUriLink());
+        assertEquals(this.uriLinks, dbType.getUriLinks());
         assertEquals(3, dbType.getAttributes().size());
         assertNull(dbType.getIdMappingName());
     }
@@ -89,7 +89,7 @@ class UniProtKBDatabaseDetailTest {
     @Test
     void testValueNotEqual() {
         UniProtDatabaseDetail n1 = createUniProtDatabaseDetail(false);
-        this.uriLink = null;
+        this.uriLinks = new UniProtDatabaseUriLinks(uriLinks.uniprotKb(), "different-publications");
         UniProtDatabaseDetail n2 = createUniProtDatabaseDetail(false);
         assertNotEquals(n1, n2);
     }
@@ -132,7 +132,7 @@ class UniProtKBDatabaseDetailTest {
                         this.name,
                         this.displayName,
                         this.category,
-                        this.uriLink,
+                        this.uriLinks,
                         this.attributes,
                         false,
                         null,
@@ -148,7 +148,7 @@ class UniProtKBDatabaseDetailTest {
                     this.name,
                     this.displayName,
                     this.category,
-                    this.uriLink,
+                    this.uriLinks,
                     this.attributes,
                     null);
         } else {
@@ -156,7 +156,7 @@ class UniProtKBDatabaseDetailTest {
                     this.name,
                     this.displayName,
                     this.category,
-                    this.uriLink,
+                    this.uriLinks,
                     null,
                     this.idMappingName);
         }
@@ -164,17 +164,17 @@ class UniProtKBDatabaseDetailTest {
 
     private UniProtDatabaseDetail createUniProtDatabaseDetailWithUniProtDataType(List<String> uniProtDatabaseDetail) {
         return new UniProtDatabaseDetail(
-                name, displayName, category, uriLink, attributes, false, null, idMappingName, null, uniProtDatabaseDetail);
+                name, displayName, category, uriLinks, attributes, false, null, idMappingName, null, uniProtDatabaseDetail);
     }
 
     static UniProtDatabaseDetail createUniProtDatabaseDetail(
             String name,
             String displayName,
             UniProtDatabaseCategory category,
-            String uriLink,
+            UniProtDatabaseUriLinks uriLinks,
             List<UniProtDatabaseAttribute> attributes,
             String idMappingName) {
         return new UniProtDatabaseDetail(
-                name, displayName, category, uriLink, attributes, false, null, idMappingName);
+                name, displayName, category, uriLinks, attributes, false, null, idMappingName);
     }
 }

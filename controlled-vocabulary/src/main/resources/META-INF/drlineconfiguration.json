@@ -3,7 +3,10 @@
 		"name": "EMBL",
 		"displayName": "EMBL",
 		"category": "SEQ",
-		"uriLink": "https://www.ebi.ac.uk/ena/browser/view/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/ena/browser/view/%id",
+		    "publications": "https://www.ebi.ac.uk/ena/browser/view/%id"
+		},
 		"attributes": [
 			{
 				"name": "ProteinId",
@@ -24,7 +27,10 @@
 		"name": "GenBank",
 		"displayName": "GenBank",
 		"category": "SEQ",
-		"uriLink": "https://www.ncbi.nlm.nih.gov/protein/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ncbi.nlm.nih.gov/protein/%id",
+		    "publications": "https://www.ncbi.nlm.nih.gov/protein/%id"
+		},
 		"implicit": true,
 		"linkedReason": "DR:EMBL",
 		"attributes": [
@@ -48,7 +54,10 @@
 		"name": "DDBJ",
 		"displayName": "DDBJ",
 		"category": "SEQ",
-		"uriLink": "https://getentry.ddbj.nig.ac.jp/search/get_entry?accnumber=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://getentry.ddbj.nig.ac.jp/search/get_entry?accnumber=%id",
+		    "publications": "https://getentry.ddbj.nig.ac.jp/search/get_entry?accnumber=%id"
+		},
 		"implicit": true,
 		"linkedReason": "DR:EMBL",
 		"attributes": [
@@ -71,14 +80,20 @@
 		"name": "CCDS",
 		"displayName": "CCDS",
 		"category": "SEQ",
-		"uriLink": "https://www.ncbi.nlm.nih.gov/CCDS/CcdsBrowse.cgi?REQUEST=CCDS&GO=MainBrowse&DATA=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ncbi.nlm.nih.gov/CCDS/CcdsBrowse.cgi?REQUEST=CCDS&GO=MainBrowse&DATA=%id",
+		    "publications": "https://www.ncbi.nlm.nih.gov/CCDS/CcdsBrowse.cgi?REQUEST=CCDS&GO=MainBrowse&DATA=%id"
+		},
         "idMappingName": "CCDS_ID"
 	},
 	{
 		"name": "PIR",
 		"displayName": "PIR",
 		"category": "SEQ",
-		"uriLink": "https://proteininformationresource.org/cgi-bin/nbrfget?uid=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://proteininformationresource.org/cgi-bin/nbrfget?uid=%id",
+		    "publications": "https://proteininformationresource.org/cgi-bin/nbrfget?uid=%id"
+		},
 		"attributes": [
 			{
 				"name": "EntryName",
@@ -91,7 +106,10 @@
 		"name": "RefSeq",
 		"displayName": "RefSeq",
 		"category": "SEQ",
-		"uriLink": "https://www.ncbi.nlm.nih.gov/protein/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ncbi.nlm.nih.gov/protein/%id",
+		    "publications": "https://www.ncbi.nlm.nih.gov/protein/%id"
+		},
 		"attributes": [
 			{
 				"name": "NucleotideSequenceId",
@@ -105,7 +123,10 @@
 		"name": "PDB",
 		"displayName": "PDB",
 		"category": "3DS",
-		"uriLink": "https://www.ebi.ac.uk/pdbe-srv/view/entry/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/pdbe-srv/view/entry/%id",
+		    "publications": "https://www.ebi.ac.uk/pdbe-srv/view/entry/%id"
+		},
         "idMappingName": "PDB_ID",
 		"attributes": [
 			{
@@ -126,13 +147,19 @@
 		"name": "SASBDB",
 		"displayName": "SASBDB",
 		"category": "3DS",
-		"uriLink": "https://www.sasbdb.org/uniprot/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://www.sasbdb.org/uniprot/%id",
+		    "publications": "https://www.sasbdb.org/uniprot/%id"
+		}
 	},
 	{
 		"name": "BMRB",
 		"displayName": "BMRB",
 		"category": "3DS",
-		"uriLink": "https://bmrb.io/data_library/summary/protein.php?uniprot=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://bmrb.io/data_library/summary/protein.php?uniprot=%id",
+		    "publications": "https://bmrb.io/data_library/summary/protein.php?uniprot=%id"
+		}
 	},
 	{
 		"name": "ModBase",
@@ -140,13 +167,19 @@
 		"category": "3DS",
 		"implicit": true,
 		"linkedReason": "All UniProtKB entries",
-		"uriLink": "https://salilab.org/modbase-cgi/model_search.cgi?searchkw=name&kword=%primaryAccession"
+		"uriLinks": {
+		    "uniprotKb": "https://salilab.org/modbase-cgi/model_search.cgi?searchkw=name&kword=%primaryAccession",
+		    "publications": "https://salilab.org/modbase-cgi/model_search.cgi?searchkw=name&kword=%primaryAccession"
+		}
 	},
 	{
 		"name": "SMR",
 		"displayName": "SMR",
 		"category": "3DS",
-		"uriLink": "https://swissmodel.expasy.org/repository/uniprot/%id?csm=%crc64"
+		"uriLinks": {
+		    "uniprotKb": "https://swissmodel.expasy.org/repository/uniprot/%id?csm=%crc64",
+		    "publications": "https://swissmodel.expasy.org/repository/uniprot/%id?csm=%crc64"
+		}
 	},
 	
 	
@@ -156,7 +189,10 @@
 		"category": "3DS",
 		"implicit": true,
 		"linkedReason": "DR:SMR<1",
-		"uriLink": "https://swissmodel.expasy.org/interactive/?ac=%primaryAccession"
+		"uriLinks": {
+		    "uniprotKb": "https://swissmodel.expasy.org/interactive/?ac=%primaryAccession",
+		    "publications": "https://swissmodel.expasy.org/interactive/?ac=%primaryAccession"
+		}
 	},
 	{
 		"name": "PDBe-KB",
@@ -164,7 +200,10 @@
 		"category": "3DS",
 		"implicit": true,
 		"linkedReason": "DR: PDB",
-		"uriLink": "https://pdbe-kb.org/proteins/%primaryAccession"
+		"uriLinks": {
+		    "uniprotKb": "https://pdbe-kb.org/proteins/%primaryAccession",
+		    "publications": "https://pdbe-kb.org/proteins/%primaryAccession"
+		}
 	},
 	{
 		"name": "PDBj",
@@ -172,7 +211,10 @@
 		"category": "3DS",
 		"implicit": true,
 		"linkedReason": "DR: PDB",
-		"uriLink": "https://pdbj.org/mine/summary/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://pdbj.org/mine/summary/%id",
+		    "publications": "https://pdbj.org/mine/summary/%id"
+		}
 	},
 	
 	{
@@ -181,7 +223,10 @@
 		"category": "3DS",
 		"implicit": true,
 		"linkedReason": "DR: PDB",
-		"uriLink": "https://www.rcsb.org/structure/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://www.rcsb.org/structure/%id",
+		    "publications": "https://www.rcsb.org/structure/%id"
+		}
 	},
 	
 	
@@ -189,7 +234,10 @@
 		"name": "BioGRID",
 		"displayName": "BioGRID",
 		"category": "PPI",
-		"uriLink": "https://thebiogrid.org/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://thebiogrid.org/%id",
+		    "publications": "https://thebiogrid.org/%id"
+		},
         "idMappingName": "BIOGRID_ID",
 		"attributes": [
 			{
@@ -202,7 +250,10 @@
 		"name": "ComplexPortal",
 		"displayName": "ComplexPortal",
 		"category": "PPI",
-		"uriLink": "https://www.ebi.ac.uk/complexportal/complex/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/complexportal/complex/%id",
+		    "publications": "https://www.ebi.ac.uk/complexportal/complex/%id"
+		},
         "idMappingName": "COMPLEXPORTAL_ID",
 		"attributes": [
 			{
@@ -215,26 +266,38 @@
 		"name": "CORUM",
 		"displayName": "CORUM",
 		"category": "PPI",
-		"uriLink": "https://mips.helmholtz-muenchen.de/corum/#?uniprotID=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://mips.helmholtz-muenchen.de/corum/#?uniprotID=%id",
+		    "publications": "https://mips.helmholtz-muenchen.de/corum/#?uniprotID=%id"
+		}
 	},
 	{
 		"name": "DIP",
 		"displayName": "DIP",
 		"category": "PPI",
-		"uriLink": "https://dip.doe-mbi.ucla.edu/dip/Browse.cgi?ID=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://dip.doe-mbi.ucla.edu/dip/Browse.cgi?ID=%id",
+		    "publications": "https://dip.doe-mbi.ucla.edu/dip/Browse.cgi?ID=%id"
+		},
         "idMappingName": "DIP_ID"
     },
 	{
 		"name": "ELM",
 		"displayName": "ELM",
 		"category": "PPI",
-		"uriLink": "http://elm.eu.org/instances.html?q=%id"
+		"uriLinks": {
+		    "uniprotKb": "http://elm.eu.org/instances.html?q=%id",
+		    "publications": "http://elm.eu.org/instances.html?q=%id"
+		}
 	},
 	{
 		"name": "IntAct",
 		"displayName": "IntAct",
 		"category": "PPI",
-		"uriLink": "https://www.ebi.ac.uk/intact/search?query=id:%primaryAccession*#interactor",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/intact/search?query=id:%primaryAccession*#interactor",
+		    "publications": "https://www.ebi.ac.uk/intact/search?query=id:%primaryAccession*#interactor"
+		},
 		"attributes": [
 			{
 				"name": "Interactions",
@@ -246,20 +309,29 @@
 		"name": "MINT",
 		"displayName": "MINT",
 		"category": "PPI",
-		"uriLink": "https://mint.bio.uniroma2.it/cgi-bin/protein.py?id=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://mint.bio.uniroma2.it/cgi-bin/protein.py?id=%id",
+		    "publications": "https://mint.bio.uniroma2.it/cgi-bin/protein.py?id=%id"
+		}
 	},
 	{
 		"name": "STRING",
 		"displayName": "STRING",
 		"category": "PPI",
-		"uriLink": "https://string-db.org/network/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://string-db.org/network/%id",
+		    "publications": "https://string-db.org/network/%id"
+		},
         "idMappingName": "STRING_ID"
 	},
 	{
 		"name": "NDEx",
 		"displayName": "NDEx",
 		"category": "PPI",
-		"uriLink": "http://www.ndexbio.org/identifiers/%id",
+		"uriLinks": {
+		    "uniprotKb": "http://www.ndexbio.org/identifiers/%id",
+		    "publications": "http://www.ndexbio.org/identifiers/%id"
+		},
 		"attributes": [
 			{
 				"name": "Evidences",
@@ -272,20 +344,29 @@
 		"name": "BindingDB",
 		"displayName": "BindingDB",
 		"category": "CHEMISTRY",
-		"uriLink": "https://www.bindingdb.org/uniprot/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://www.bindingdb.org/uniprot/%id",
+		    "publications": "https://www.bindingdb.org/uniprot/%id"
+		}
 	},
 	{
 		"name": "ChEMBL",
 		"displayName": "ChEMBL",
 		"category": "CHEMISTRY",
-		"uriLink": "https://www.ebi.ac.uk/chembl/target_report_card/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/chembl/target_report_card/%id",
+		    "publications": "https://www.ebi.ac.uk/chembl/target_report_card/%id"
+		},
         "idMappingName": "CHEMBL_ID"
 	},
 	{
 		"name": "DrugBank",
 		"displayName": "DrugBank",
 		"category": "CHEMISTRY",
-		"uriLink": "https://www.drugbank.ca/drugs/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.drugbank.ca/drugs/%id",
+		    "publications": "https://www.drugbank.ca/drugs/%id"
+		},
         "idMappingName": "DRUGBANK_ID",
 		"attributes": [
 			{
@@ -298,14 +379,20 @@
 		"name": "GuidetoPHARMACOLOGY",
 		"displayName": "GuidetoPHARMACOLOGY",
 		"category": "CHEMISTRY",
-		"uriLink": "https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=%id",
+		    "publications": "https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=%id"
+		},
         "idMappingName": "GUIDETOPHARMACOLOGY_ID"
 	},
 	{
 		"name": "SwissLipids",
 		"displayName": "SwissLipids",
 		"category": "CHEMISTRY",
-		"uriLink": "https://www.swisslipids.org/#/entity/%id/",
+		"uriLinks": {
+		    "uniprotKb": "https://www.swisslipids.org/#/entity/%id/",
+		    "publications": "https://www.swisslipids.org/#/entity/%id/"
+		},
         "idMappingName": "SWISSLIPIDS_ID"
 			
 	},
@@ -314,7 +401,10 @@
 		"name": "Allergome",
 		"displayName": "Allergome",
 		"category": "PFAM",
-		"uriLink": "https://www.allergome.org/script/dettaglio.php?id_molecule=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.allergome.org/script/dettaglio.php?id_molecule=%id",
+		    "publications": "https://www.allergome.org/script/dettaglio.php?id_molecule=%id"
+		},
         "idMappingName": "ALLERGOME_ID",
 		"attributes": [
 			{
@@ -327,7 +417,10 @@
 		"name": "CAZy",
 		"displayName": "CAZy",
 		"category": "PFAM",
-		"uriLink": "https://www.cazy.org/%id.html",
+		"uriLinks": {
+		    "uniprotKb": "https://www.cazy.org/%id.html",
+		    "publications": "https://www.cazy.org/%id.html"
+		},
 		"attributes": [
 			{
 				"name": "FamilyName",
@@ -339,7 +432,10 @@
 		"name": "ESTHER",
 		"displayName": "ESTHER",
 		"category": "PFAM",
-		"uriLink": "https://bioweb.supagro.inra.fr/ESTHER/gene_locus?name=%id&class=Gene_locus",
+		"uriLinks": {
+		    "uniprotKb": "https://bioweb.supagro.inra.fr/ESTHER/gene_locus?name=%id&class=Gene_locus",
+		    "publications": "https://bioweb.supagro.inra.fr/ESTHER/gene_locus?name=%id&class=Gene_locus"
+		},
         "idMappingName": "ESTHER_ID",
 		"attributes": [
 			{
@@ -352,20 +448,29 @@
 		"name": "IMGT_GENE-DB",
 		"displayName": "IMGT_GENE-DB",
 		"category": "PFAM",
-		"uriLink": "https://www.imgt.org/IMGT_GENE-DB/GENElect?query=2+%id&species=Homo+sapiens"
+		"uriLinks": {
+		    "uniprotKb": "https://www.imgt.org/IMGT_GENE-DB/GENElect?query=2+%id&species=Homo+sapiens",
+		    "publications": "https://www.imgt.org/IMGT_GENE-DB/GENElect?query=2+%id&species=Homo+sapiens"
+		}
 	},
 	{
 		"name": "MEROPS",
 		"displayName": "MEROPS",
 		"category": "PFAM",
-		"uriLink": "https://www.ebi.ac.uk/merops/cgi-bin/pepsum?mid=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/merops/cgi-bin/pepsum?mid=%id",
+		    "publications": "https://www.ebi.ac.uk/merops/cgi-bin/pepsum?mid=%id"
+		},
         "idMappingName": "MEROPS_ID"
 	},
 	{
 		"name": "MoonDB",
 		"displayName": "MoonDB",
 		"category": "PFAM",
-		"uriLink": "http://moondb.hb.univ-amu.fr/protein/%id",
+		"uriLinks": {
+		    "uniprotKb": "http://moondb.hb.univ-amu.fr/protein/%id",
+		    "publications": "http://moondb.hb.univ-amu.fr/protein/%id"
+		},
 		"attributes": [
 			{
 				"name": "Type",
@@ -377,13 +482,19 @@
 		"name": "MoonProt",
 		"displayName": "MoonProt",
 		"category": "PFAM",
-		"uriLink": "http://www.moonlightingproteins.org/proteins/?q=%id"
+		"uriLinks": {
+		    "uniprotKb": "http://www.moonlightingproteins.org/proteins/?q=%id",
+		    "publications": "http://www.moonlightingproteins.org/proteins/?q=%id"
+		}
 	},
 	{
 		"name": "PeroxiBase",
 		"displayName": "PeroxiBase",
 		"category": "PFAM",
-		"uriLink": "https://peroxibase.toulouse.inra.fr/display_perox/view_perox/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://peroxibase.toulouse.inra.fr/display_perox/view_perox/%id",
+		    "publications": "https://peroxibase.toulouse.inra.fr/display_perox/view_perox/%id"
+		},
         "idMappingName": "PEROXIBASE_ID",
 		"attributes": [
 			{
@@ -396,7 +507,10 @@
 		"name": "REBASE",
 		"displayName": "REBASE",
 		"category": "PFAM",
-		"uriLink": "https://rebase.neb.com/rebase/enz/%id.html",
+		"uriLinks": {
+		    "uniprotKb": "https://rebase.neb.com/rebase/enz/%id.html",
+		    "publications": "https://rebase.neb.com/rebase/enz/%id.html"
+		},
         "idMappingName": "REBASE_ID",
 		"attributes": [
 			{
@@ -409,7 +523,10 @@
 		"name": "TCDB",
 		"displayName": "TCDB",
 		"category": "PFAM",
-		"uriLink": "https://www.tcdb.org/search/result.php?tc=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.tcdb.org/search/result.php?tc=%id",
+		    "publications": "https://www.tcdb.org/search/result.php?tc=%id"
+		},
         "idMappingName": "TCDB_ID",
 		"attributes": [
 			{
@@ -422,7 +539,10 @@
 		"name": "UniLectin",
 		"displayName": "UniLectin",
 		"category": "PFAM",
-		"uriLink": "https://unilectin.unige.ch/unilectin3D/display_lectin?uniprot=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://unilectin.unige.ch/unilectin3D/display_lectin?uniprot=%id",
+		    "publications": "https://unilectin.unige.ch/unilectin3D/display_lectin?uniprot=%id"
+		}
 	},
 	{
 		"name": "GPCRDB",
@@ -430,26 +550,38 @@
 		"category": "PFAM",
 		"implicit": true,
 		"linkedReason": "CC:SIMILARITY: Belongs to the G-protein coupled receptor",
-		"uriLink": "https://gpcrdb.org/protein/%primaryAccession/"
+		"uriLinks": {
+		    "uniprotKb": "https://gpcrdb.org/protein/%primaryAccession/",
+		    "publications": "https://gpcrdb.org/protein/%primaryAccession/"
+		}
 	},	
 	
 	{
 		"name": "CarbonylDB",
 		"displayName": "CarbonylDB",
 		"category": "PTM",
-		"uriLink": "https://carbonyldb.missouri.edu/CarbonylDB/index.php/detail/protein/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://carbonyldb.missouri.edu/CarbonylDB/index.php/detail/protein/%id",
+		    "publications": "https://carbonyldb.missouri.edu/CarbonylDB/index.php/detail/protein/%id"
+		}
 	},
 	{
 		"name": "DEPOD",
 		"displayName": "DEPOD",
 		"category": "PTM",
-		"uriLink": "https://depod.zellbiologie.uni-bonn.de/showp.php?name=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://depod.zellbiologie.uni-bonn.de/showp.php?name=%id",
+		    "publications": "https://depod.zellbiologie.uni-bonn.de/showp.php?name=%id"
+		}
 	},
 	{
 		"name": "GlyConnect",
 		"displayName": "GlyConnect",
 		"category": "PTM",
-		"uriLink": "https://glyconnect.expasy.org/gcx/search/view/glycome/Protein/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://glyconnect.expasy.org/gcx/search/view/glycome/Protein/%id",
+		    "publications": "https://glyconnect.expasy.org/gcx/search/view/glycome/Protein/%id"
+		},
         "idMappingName": "GLYCONNECT_ID",
 		"attributes": [			
 			{
@@ -462,7 +594,10 @@
 		"name": "GlyCosmos",
 		"displayName": "GlyCosmos",
 		"category": "PTM",
-		"uriLink": "https://glycosmos.org/glycoproteins/show/uniprot/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://glycosmos.org/glycoproteins/show/uniprot/%id",
+		    "publications": "https://glycosmos.org/glycoproteins/show/uniprot/%id"
+		},
 		"attributes": [
 			{
 				"name": "glycosylation",
@@ -474,7 +609,10 @@
 		"name": "GlyGen",
 		"displayName": "GlyGen",
 		"category": "PTM",
-		"uriLink": "https://glygen.org/protein/%id#Glycosylation",
+		"uriLinks": {
+		    "uniprotKb": "https://glygen.org/protein/%id#Glycosylation",
+		    "publications": "https://glygen.org/protein/%id#Glycosylation"
+		},
         "attributes": [
         {
           "name": "glycosylation",
@@ -486,133 +624,196 @@
 		"name": "iPTMnet",
 		"displayName": "iPTMnet",
 		"category": "PTM",
-		"uriLink": "https://research.bioinformatics.udel.edu/iptmnet/entry/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://research.bioinformatics.udel.edu/iptmnet/entry/%id",
+		    "publications": "https://research.bioinformatics.udel.edu/iptmnet/entry/%id"
+		}
 	},
 	{
 		"name": "PhosphoSitePlus",
 		"displayName": "PhosphoSitePlus",
 		"category": "PTM",
-		"uriLink": "https://www.phosphosite.org/uniprotAccAction?id=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://www.phosphosite.org/uniprotAccAction?id=%id",
+		    "publications": "https://www.phosphosite.org/uniprotAccAction?id=%id"
+		}
 	},
 	{
 		"name": "SwissPalm",
 		"displayName": "SwissPalm",
 		"category": "PTM",
-		"uriLink": "https://swisspalm.org/proteins/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://swisspalm.org/proteins/%id",
+		    "publications": "https://swisspalm.org/proteins/%id"
+		}
 	},
 	{
 		"name": "UniCarbKB",
 		"displayName": "UniCarbKB",
 		"category": "PTM",
-		"uriLink": "https://www.unicarbkb.org/proteinsummary/%id/annotated"
+		"uriLinks": {
+		    "uniprotKb": "https://www.unicarbkb.org/proteinsummary/%id/annotated",
+		    "publications": "https://www.unicarbkb.org/proteinsummary/%id/annotated"
+		}
 	},
 	{
 		"name": "MetOSite",
 		"displayName": "MetOSite",
 		"category": "PTM",
-		"uriLink": "https://metosite.uma.es/scan/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://metosite.uma.es/scan/%id",
+		    "publications": "https://metosite.uma.es/scan/%id"
+		}
 	},
 	{
 		"name": "BioMuta",
 		"displayName": "BioMuta",
 		"category": "GVD",
-		"uriLink": "https://hive.biochemistry.gwu.edu/tools/biomuta/biomuta.php?gene=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://hive.biochemistry.gwu.edu/tools/biomuta/biomuta.php?gene=%id",
+		    "publications": "https://hive.biochemistry.gwu.edu/tools/biomuta/biomuta.php?gene=%id"
+		},
         "idMappingName": "BIOMUTA_ID"
 	},
 	{
 		"name": "DMDM",
 		"displayName": "DMDM",
 		"category": "GVD",
-		"uriLink": "https://bioinf.umbc.edu/dmdm/gene_prot_page.php?search_type=protein&id=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://bioinf.umbc.edu/dmdm/gene_prot_page.php?search_type=protein&id=%id",
+		    "publications": "https://bioinf.umbc.edu/dmdm/gene_prot_page.php?search_type=protein&id=%id"
+		},
         "idMappingName": "DMDM_ID"
 	},
 	{
 		"name": "dbSNP",
 		"displayName": "dbSNP",
 		"category": "GVD",
-		"uriLink": "https://www.ncbi.nlm.nih.gov/snp/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://www.ncbi.nlm.nih.gov/snp/%id",
+		    "publications": "https://www.ncbi.nlm.nih.gov/snp/%id"
+		}
 	},
 	{
 		"name": "OGP",
 		"displayName": "OGP",
 		"category": "2DG",
-		"uriLink": "http://usc_ogp_2ddatabase.cesga.es/cgi-bin/2d/2d.cgi?%id"	
+		"uriLinks": {
+		    "uniprotKb": "http://usc_ogp_2ddatabase.cesga.es/cgi-bin/2d/2d.cgi?%id",
+		    "publications": "http://usc_ogp_2ddatabase.cesga.es/cgi-bin/2d/2d.cgi?%id"
+		}
 	},
 	{
 		"name": "REPRODUCTION-2DPAGE",
 		"displayName": "REPRODUCTION-2DPAGE",
 		"category": "2DG",	
-		"uriLink": "http://reprod.njmu.edu.cn/cgi-bin/2d/2d.cgi?%id"
+		"uriLinks": {
+		    "uniprotKb": "http://reprod.njmu.edu.cn/cgi-bin/2d/2d.cgi?%id",
+		    "publications": "http://reprod.njmu.edu.cn/cgi-bin/2d/2d.cgi?%id"
+		}
 	},
 	{
 		"name": "CPTAC",
 		"displayName": "CPTAC",
 		"category": "PROTEOMIC",
-		"uriLink": "https://assays.cancer.gov/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://assays.cancer.gov/%id",
+		    "publications": "https://assays.cancer.gov/%id"
+		},
         "idMappingName": "CPTAC_ID"
 	},
 	{
 		"name": "PaxDb",
 		"displayName": "PaxDb",
 		"category": "PROTEOMIC",
-		"uriLink": "https://pax-db.org/uniprot_redirect/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://pax-db.org/uniprot_redirect/%id",
+		    "publications": "https://pax-db.org/uniprot_redirect/%id"
+		}
 	},
 	{
 		"name": "PeptideAtlas",
 		"displayName": "PeptideAtlas",
 		"category": "PROTEOMIC",
-		"uriLink": "https://db.systemsbiology.net/sbeams/cgi/PeptideAtlas/Search?action=GO&search_key=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://db.systemsbiology.net/sbeams/cgi/PeptideAtlas/Search?action=GO&search_key=%id",
+		    "publications": "https://db.systemsbiology.net/sbeams/cgi/PeptideAtlas/Search?action=GO&search_key=%id"
+		}
 	},
 	{
 		"name": "PRIDE",
 		"displayName": "PRIDE",
 		"category": "PROTEOMIC",
-		"uriLink": "https://www.ebi.ac.uk/pride/archive/proteins/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/pride/archive/proteins/%id",
+		    "publications": "https://www.ebi.ac.uk/pride/archive/proteins/%id"
+		}
 	},
 	{
 		"name": "ProMEX",
 		"displayName": "ProMEX",
 		"category": "PROTEOMIC",
-		"uriLink": "http://promex.pph.univie.ac.at/promex/?ac=%id"	
+		"uriLinks": {
+		    "uniprotKb": "http://promex.pph.univie.ac.at/promex/?ac=%id",
+		    "publications": "http://promex.pph.univie.ac.at/promex/?ac=%id"
+		}
 	},
 	{
 		"name": "ProteomicsDB",
 		"displayName": "ProteomicsDB",
 		"category": "PROTEOMIC",
-		"uriLink": "https://www.proteomicsdb.org/proteomicsdb/#protein/proteinDetails/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.proteomicsdb.org/proteomicsdb/#protein/proteinDetails/%id",
+		    "publications": "https://www.proteomicsdb.org/proteomicsdb/#protein/proteinDetails/%id"
+		},
         "idMappingName": "PROTEOMICSDB_ID"
 	},
 	{
 		"name": "Pumba",
 		"displayName": "Pumba",
 		"category": "PROTEOMIC",
-		"uriLink": "https://pumba.dcsr.unil.ch/lanes/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://pumba.dcsr.unil.ch/lanes/%id",
+		    "publications": "https://pumba.dcsr.unil.ch/lanes/%id"
+		}
 	},
 	{
 		"name": "TopDownProteomics",
 		"displayName": "TopDownProteomics",
 		"category": "PROTEOMIC",
-		"uriLink": "http://repository.topdownproteomics.org/Proteoforms?query=%id"
+		"uriLinks": {
+		    "uniprotKb": "http://repository.topdownproteomics.org/Proteoforms?query=%id",
+		    "publications": "http://repository.topdownproteomics.org/Proteoforms?query=%id"
+		}
 	},
 	{
 		"name": "jPOST",
 		"displayName": "jPOST",
 		"category": "PROTEOMIC",
-		"uriLink": "https://globe.jpostdb.org/protein?id=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://globe.jpostdb.org/protein?id=%id",
+		    "publications": "https://globe.jpostdb.org/protein?id=%id"
+		}
 	},
 	
 	{
 		"name": "MassIVE",
 		"displayName": "MassIVE",
 		"category": "PROTEOMIC",
-		"uriLink": "https://massive.ucsd.edu/ProteoSAFe/protein_explorer.jsp?libraries=2&protein_name=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://massive.ucsd.edu/ProteoSAFe/protein_explorer.jsp?libraries=2&protein_name=%id",
+		    "publications": "https://massive.ucsd.edu/ProteoSAFe/protein_explorer.jsp?libraries=2&protein_name=%id"
+		}
 	},
 	
 	{
 		"name": "DNASU",
 		"displayName": "DNASU",
 		"category": "PAM",
-		"uriLink": "https://dnasu.org/DNASU/AdvancedSearchOptions.do?geneName=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://dnasu.org/DNASU/AdvancedSearchOptions.do?geneName=%id",
+		    "publications": "https://dnasu.org/DNASU/AdvancedSearchOptions.do?geneName=%id"
+		},
         "idMappingName": "DNASU_ID"
 	},
 	
@@ -620,7 +821,10 @@
 		"name": "Ensembl",
 		"displayName": "Ensembl",
 		"category": "GMA",
-		"uriLink": "https://www.ensembl.org/id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ensembl.org/id/%id",
+		    "publications": "https://www.ensembl.org/id/%id"
+		},
         "idMappingName": "ENSEMBL_ID",
 		"attributes": [
 			{
@@ -639,7 +843,10 @@
 		"name": "EnsemblBacteria",
 		"displayName": "EnsemblBacteria",
 		"category": "GMA",
-		"uriLink": "https://www.ensemblgenomes.org/id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ensemblgenomes.org/id/%id",
+		    "publications": "https://www.ensemblgenomes.org/id/%id"
+		},
 		"attributes": [
 			{
 				"name": "ProteinId",
@@ -657,7 +864,10 @@
 		"name": "EnsemblFungi",
 		"displayName": "EnsemblFungi",
 		"category": "GMA",
-		"uriLink": "https://www.ensemblgenomes.org/id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ensemblgenomes.org/id/%id",
+		    "publications": "https://www.ensemblgenomes.org/id/%id"
+		},
 		"attributes": [
 			{
 				"name": "ProteinId",
@@ -675,7 +885,10 @@
 		"name": "EnsemblMetazoa",
 		"displayName": "EnsemblMetazoa",
 		"category": "GMA",
-		"uriLink": "https://www.ensemblgenomes.org/id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ensemblgenomes.org/id/%id",
+		    "publications": "https://www.ensemblgenomes.org/id/%id"
+		},
 		"attributes": [
 			{
 				"name": "ProteinId",
@@ -693,7 +906,10 @@
 		"name": "EnsemblPlants",
 		"displayName": "EnsemblPlants",
 		"category": "GMA",
-		"uriLink": "https://www.ensemblgenomes.org/id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ensemblgenomes.org/id/%id",
+		    "publications": "https://www.ensemblgenomes.org/id/%id"
+		},
 		"attributes": [
 			{
 				"name": "ProteinId",
@@ -711,7 +927,10 @@
 		"name": "EnsemblProtists",
 		"displayName": "EnsemblProtists",
 		"category": "GMA",
-		"uriLink": "https://www.ensemblgenomes.org/id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ensemblgenomes.org/id/%id",
+		    "publications": "https://www.ensemblgenomes.org/id/%id"
+		},
 		"attributes": [
 			{
 				"name": "ProteinId",
@@ -729,14 +948,20 @@
 		"name": "GeneID",
 		"displayName": "GeneID",
 		"category": "GMA",
-		"uriLink": "https://www.ncbi.nlm.nih.gov/gene/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ncbi.nlm.nih.gov/gene/%id",
+		    "publications": "https://www.ncbi.nlm.nih.gov/gene/%id"
+		},
         "idMappingName": "P_ENTREZGENEID"
 	},
 	{
 		"name": "Gramene",
 		"displayName": "Gramene",
 		"category": "GMA",
-		"uriLink": "https://ensembl.gramene.org/id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://ensembl.gramene.org/id/%id",
+		    "publications": "https://ensembl.gramene.org/id/%id"
+		},
 		"attributes": [
 			{
 				"name": "ProteinId",
@@ -754,14 +979,20 @@
 		"name": "KEGG",
 		"displayName": "KEGG",
 		"category": "GMA",
-		"uriLink": "https://www.genome.jp/dbget-bin/www_bget?%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.genome.jp/dbget-bin/www_bget?%id",
+		    "publications": "https://www.genome.jp/dbget-bin/www_bget?%id"
+		},
 		"idMappingName": "KEGG_ID"
 	},
 	{
 		"name": "MANE-Select",
 		"displayName": "MANE-Select",
 		"category": "GMA",
-		"uriLink": "https://www.ensembl.org/id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ensembl.org/id/%id",
+		    "publications": "https://www.ensembl.org/id/%id"
+		},
 		"attributes": [
 			{
 				"name": "ProteinId",
@@ -784,7 +1015,10 @@
 		"name": "PATRIC",
 		"displayName": "PATRIC",
 		"category": "GMA",
-		"uriLink": "https://www.patricbrc.org/view/Feature/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.patricbrc.org/view/Feature/%id",
+		    "publications": "https://www.patricbrc.org/view/Feature/%id"
+		},
         "idMappingName": "PATRIC_ID",
 		"attributes": [
 			{
@@ -797,7 +1031,10 @@
 		"name": "UCSC",
 		"displayName": "UCSC",
 		"category": "GMA",	
-		"uriLink": "https://genome.ucsc.edu/cgi-bin/hgLinkIn?resource=uniprot&id=%primaryAccession",
+		"uriLinks": {
+		    "uniprotKb": "https://genome.ucsc.edu/cgi-bin/hgLinkIn?resource=uniprot&id=%primaryAccession",
+		    "publications": "https://genome.ucsc.edu/cgi-bin/hgLinkIn?resource=uniprot&id=%primaryAccession"
+		},
         "idMappingName": "UCSC_ID",
 		"attributes": [
 			{
@@ -810,7 +1047,10 @@
 		"name": "VectorBase",
 		"displayName": "VectorBase",
 		"category": "GMA",
-		"uriLink": "https://www.vectorbase.org/id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.vectorbase.org/id/%id",
+		    "publications": "https://www.vectorbase.org/id/%id"
+		},
 		"attributes": [
 			{
 				"name": "ProteinId",
@@ -828,7 +1068,10 @@
 		"name": "WBParaSite",
 		"displayName": "WBParaSite",
 		"category": "GMA",
-		"uriLink": "https://parasite.wormbase.org/id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://parasite.wormbase.org/id/%id",
+		    "publications": "https://parasite.wormbase.org/id/%id"
+		},
         "idMappingName": "WBPARASITE_ID",
 		"attributes": [
 			{
@@ -847,7 +1090,10 @@
 		"name": "ArachnoServer",
 		"displayName": "ArachnoServer",
 		"category": "ORG",
-		"uriLink": "http://www.arachnoserver.org/toxincard.html?id=%id",
+		"uriLinks": {
+		    "uniprotKb": "http://www.arachnoserver.org/toxincard.html?id=%id",
+		    "publications": "http://www.arachnoserver.org/toxincard.html?id=%id"
+		},
         "idMappingName": "ARACHNOSERVER_ID",
 		"attributes": [
 			{
@@ -861,13 +1107,19 @@
 		"displayName": "Araport",
 		"category": "ORG",
         "idMappingName": "ARAPORT_ID",
-		"uriLink": "https://bar.utoronto.ca/thalemine/portal.do?externalids=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://bar.utoronto.ca/thalemine/portal.do?externalids=%id",
+		    "publications": "https://bar.utoronto.ca/thalemine/portal.do?externalids=%id"
+		}
 	},
 	{
 		"name": "CGD",
 		"displayName": "CGD",
 		"category": "ORG",
-		"uriLink": "http://www.candidagenome.org/cgi-bin/locus.pl?dbid=%id",
+		"uriLinks": {
+		    "uniprotKb": "http://www.candidagenome.org/cgi-bin/locus.pl?dbid=%id",
+		    "publications": "http://www.candidagenome.org/cgi-bin/locus.pl?dbid=%id"
+		},
         "idMappingName": "CGD",
 		"attributes": [
 			{
@@ -880,7 +1132,10 @@
 		"name": "ConoServer",
 		"displayName": "ConoServer",
 		"category": "ORG",
-		"uriLink": "https://www.conoserver.org/?page=card&table=protein&id=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.conoserver.org/?page=card&table=protein&id=%id",
+		    "publications": "https://www.conoserver.org/?page=card&table=protein&id=%id"
+		},
         "idMappingName": "CONOSERVER_ID",
 		"attributes": [
 			{
@@ -893,13 +1148,19 @@
 		"name": "CTD",
 		"displayName": "CTD",
 		"category": "ORG",
-		"uriLink": "https://ctdbase.org/detail.go?type=gene&db=GENE&acc=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://ctdbase.org/detail.go?type=gene&db=GENE&acc=%id",
+		    "publications": "https://ctdbase.org/detail.go?type=gene&db=GENE&acc=%id"
+		}
 	},
 	{
 		"name": "dictyBase",
 		"displayName": "dictyBase",
 		"category": "ORG",
-		"uriLink": "http://dictybase.org/db/cgi-bin/gene_page.pl?primary_id=%id",
+		"uriLinks": {
+		    "uniprotKb": "http://dictybase.org/db/cgi-bin/gene_page.pl?primary_id=%id",
+		    "publications": "http://dictybase.org/db/cgi-bin/gene_page.pl?primary_id=%id"
+		},
         "idMappingName": "DICTYBASE_ID",
 		"attributes": [
 			{
@@ -912,34 +1173,49 @@
 		"name": "DisGeNET",
 		"displayName": "DisGeNET",
 		"category": "ORG",
-		"uriLink": "https://www.disgenet.com/search?view=GENES&idents=%id&source=ALL&tab=GDA"
+		"uriLinks": {
+		    "uniprotKb": "https://www.disgenet.com/search?view=GENES&idents=%id&source=ALL&tab=GDA",
+		    "publications": "https://www.disgenet.com/search?view=GENES&idents=%id&source=ALL&tab=GDA"
+		}
 	},
 	{
 		"name": "EchoBASE",
 		"displayName": "EchoBASE",
 		"category": "ORG",
-		"uriLink": "https://www.york.ac.uk/res/thomas/Gene.cfm?recordID=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.york.ac.uk/res/thomas/Gene.cfm?recordID=%id",
+		    "publications": "https://www.york.ac.uk/res/thomas/Gene.cfm?recordID=%id"
+		},
         "idMappingName": "ECHOBASE_ID"
     },
 	{
 		"name": "euHCVdb",
 		"displayName": "euHCVdb",
 		"category": "ORG",
-		"uriLink": "https://euhcvdb.lyon.inserm.fr/euHCVdb/do/displayHCVEntry?primaryAC=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://euhcvdb.lyon.inserm.fr/euHCVdb/do/displayHCVEntry?primaryAC=%id",
+		    "publications": "https://euhcvdb.lyon.inserm.fr/euHCVdb/do/displayHCVEntry?primaryAC=%id"
+		},
         "idMappingName": "EUHCVDB_ID"
 	},
 	{
 		"name": "VEuPathDB",
 		"displayName": "VEuPathDB",
 		"category": "ORG",
-		"uriLink": "https://www.veupathdb.org/gene/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.veupathdb.org/gene/%id",
+		    "publications": "https://www.veupathdb.org/gene/%id"
+		},
         "idMappingName": "VEUPATHDB_ID"
 	},
 	{
 		"name": "FlyBase",
 		"displayName": "FlyBase",
 		"category": "ORG",
-		"uriLink": "https://flybase.org/reports/%id.html",
+		"uriLinks": {
+		    "uniprotKb": "https://flybase.org/reports/%id.html",
+		    "publications": "https://flybase.org/reports/%id.html"
+		},
         "idMappingName": "FLYBASE_ID",
 		"attributes": [
 			{
@@ -952,21 +1228,30 @@
 		"name": "GeneCards",
 		"displayName": "GeneCards",
 		"category": "ORG",
-		"uriLink": "https://www.genecards.org/cgi-bin/carddisp.pl?gene=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.genecards.org/cgi-bin/carddisp.pl?gene=%id",
+		    "publications": "https://www.genecards.org/cgi-bin/carddisp.pl?gene=%id"
+		},
         "idMappingName": "GENECARDS_ID"
     },
 	{
 		"name": "GeneReviews",
 		"displayName": "GeneReviews",
 		"category": "ORG",
-		"uriLink": "https://www.ncbi.nlm.nih.gov/books/NBK1116/?term=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ncbi.nlm.nih.gov/books/NBK1116/?term=%id",
+		    "publications": "https://www.ncbi.nlm.nih.gov/books/NBK1116/?term=%id"
+		},
         "idMappingName": "GENEREVIEWS_ID"
 	},
 	{
 		"name": "HGNC",
 		"displayName": "HGNC",
 		"category": "ORG",
-		"uriLink": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/%id",
+		    "publications": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/%id"
+		},
         "idMappingName": "HGNC_ID",
 		"attributes": [
 			{
@@ -979,7 +1264,10 @@
 		"name": "AGR",
 		"displayName": "AGR",
 		"category": "ORG",
-		"uriLink": "https://alliancegenome.org/gene/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://alliancegenome.org/gene/%id",
+		    "publications": "https://alliancegenome.org/gene/%id"
+		}
 	},
 	
 	{
@@ -988,7 +1276,10 @@
 		"category": "ORG",
 		"implicit": true,
 		"linkedReason": "DR:HGNC",
-		"uriLink": "http://genatlas.medecine.univ-paris5.fr/fiche.php?symbol=%GeneName"
+		"uriLinks": {
+		    "uniprotKb": "http://genatlas.medecine.univ-paris5.fr/fiche.php?symbol=%GeneName",
+		    "publications": "http://genatlas.medecine.univ-paris5.fr/fiche.php?symbol=%GeneName"
+		}
 		
 	},
 	{
@@ -997,7 +1288,10 @@
 		"category": "GVD",
 		"implicit": true,
 		"linkedReason": "DR:HGNC",
-		"uriLink": "https://search.clinicalgenome.org/kb/genes/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://search.clinicalgenome.org/kb/genes/%id",
+		    "publications": "https://search.clinicalgenome.org/kb/genes/%id"
+		}
 		
 	},
 	{
@@ -1006,14 +1300,20 @@
 		"category": "GVD",
 		"implicit": true,
 		"linkedReason": "DR:HGNC",
-		"uriLink": "https://search.thegencc.org/genes/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://search.thegencc.org/genes/%id",
+		    "publications": "https://search.thegencc.org/genes/%id"
+		}
 		
 	},
 	{
 		"name": "HPA",
 		"displayName": "HPA",
 		"category": "ORG",
-		"uriLink": "https://www.proteinatlas.org/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.proteinatlas.org/%id",
+		    "publications": "https://www.proteinatlas.org/%id"
+		},
         "attributes": [
           {
             "name": "ExpressionPatterns",
@@ -1025,14 +1325,20 @@
 		"name": "Leproma",
 		"displayName": "Leproma",
 		"category": "ORG",
-		"uriLink": "https://mycobrowser.epfl.ch/genes/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://mycobrowser.epfl.ch/genes/%id",
+		    "publications": "https://mycobrowser.epfl.ch/genes/%id"
+		},
         "idMappingName": "LEPROMA_ID"
 	},
 	{
 		"name": "MaizeGDB",
 		"displayName": "MaizeGDB",
 		"category": "ORG",
-		"uriLink": "https://www.maizegdb.org/gene_center/gene/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.maizegdb.org/gene_center/gene/%id",
+		    "publications": "https://www.maizegdb.org/gene_center/gene/%id"
+		},
         "idMappingName": "MAIZEGDB_ID",
 		"attributes": [
 			{
@@ -1045,13 +1351,19 @@
 		"name": "MalaCards",
 		"displayName": "MalaCards",
 		"category": "ORG",
-		"uriLink": "https://www.malacards.org/search/eliteGene/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://www.malacards.org/search/eliteGene/%id",
+		    "publications": "https://www.malacards.org/search/eliteGene/%id"
+		}
 	},
 	{
 		"name": "MGI",
 		"displayName": "MGI",
 		"category": "ORG",
-		"uriLink": "https://www.informatics.jax.org/marker/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.informatics.jax.org/marker/%id",
+		    "publications": "https://www.informatics.jax.org/marker/%id"
+		},
         "idMappingName": "MGI_ID",
 		"attributes": [
 			{
@@ -1064,7 +1376,10 @@
 		"name": "MIM",
 		"displayName": "MIM",
 		"category": "ORG",
-		"uriLink": "https://www.omim.org/entry/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.omim.org/entry/%id",
+		    "publications": "https://www.omim.org/entry/%id"
+		},
         "idMappingName": "MIM_ID",
 		"uniProtDataTypes":  "DISEASE,UNIPROTKB",
 		"attributes": [
@@ -1078,20 +1393,29 @@
 		"name": "NIAGADS",
 		"displayName": "NIAGADS",
 		"category": "ORG",
-		"uriLink": "https://www.niagads.org/genomics/app/record/gene/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://www.niagads.org/genomics/app/record/gene/%id",
+		    "publications": "https://www.niagads.org/genomics/app/record/gene/%id"
+		}
 	},
 	{
 		"name": "OpenTargets",
 		"displayName": "OpenTargets",
 		"category": "ORG",
-		"uriLink": "https://platform.opentargets.org/target/%id/associations",
+		"uriLinks": {
+		    "uniprotKb": "https://platform.opentargets.org/target/%id/associations",
+		    "publications": "https://platform.opentargets.org/target/%id/associations"
+		},
         "idMappingName": "OPENTARGETS_ID"
 	},
 	{
 		"name": "Orphanet",
 		"displayName": "Orphanet",
 		"category": "ORG",
-		"uriLink": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=GB&Expert=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=GB&Expert=%id",
+		    "publications": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=GB&Expert=%id"
+		},
         "idMappingName": "ORPHANET_ID",
 		"attributes": [
 			{
@@ -1104,21 +1428,30 @@
 		"name": "ClinPGx",
 		"displayName": "ClinPGx",
 		"category": "ORG",
-		"uriLink": "https://www.clinpgx.org/gene/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.clinpgx.org/gene/%id",
+		    "publications": "https://www.clinpgx.org/gene/%id"
+		},
         "idMappingName": "CLINPGX_ID"
     },
 	{
 		"name": "PneumoBrowse",
 		"displayName": "PneumoBrowse",
 		"category": "ORG",
-		"uriLink": "https://pneumobrowse2.veeninglab.com/?config=config.json&searchstrainstring=D39V:%id",
+		"uriLinks": {
+		    "uniprotKb": "https://pneumobrowse2.veeninglab.com/?config=config.json&searchstrainstring=D39V:%id",
+		    "publications": "https://pneumobrowse2.veeninglab.com/?config=config.json&searchstrainstring=D39V:%id"
+		},
 		"idMappingName": "PNEUMOBROWSE_ID"
 	},
 	{
 		"name": "PomBase",
 		"displayName": "PomBase",
 		"category": "ORG",
-		"uriLink": "https://www.pombase.org/gene/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.pombase.org/gene/%id",
+		    "publications": "https://www.pombase.org/gene/%id"
+		},
         "idMappingName": "POMBASE_ID",
 		"attributes": [
 			{
@@ -1131,14 +1464,20 @@
 		"name": "PseudoCAP",
 		"displayName": "PseudoCAP",
 		"category": "ORG",
-		"uriLink": "https://www.pseudomonas.com/feature/show?locus_tag=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.pseudomonas.com/feature/show?locus_tag=%id",
+		    "publications": "https://www.pseudomonas.com/feature/show?locus_tag=%id"
+		},
         "idMappingName": "PSEUDOCAP_ID"
     },
 	{
 		"name": "RGD",
 		"displayName": "RGD",
 		"category": "ORG",
-		"uriLink": "https://rgd.mcw.edu/rgdweb/report/gene/main.html?id=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://rgd.mcw.edu/rgdweb/report/gene/main.html?id=%id",
+		    "publications": "https://rgd.mcw.edu/rgdweb/report/gene/main.html?id=%id"
+		},
         "idMappingName": "RGD_ID",
 		"attributes": [
 			{
@@ -1151,7 +1490,10 @@
 		"name": "SGD",
 		"displayName": "SGD",
 		"category": "ORG",
-		"uriLink": "https://www.yeastgenome.org/locus/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.yeastgenome.org/locus/%id",
+		    "publications": "https://www.yeastgenome.org/locus/%id"
+		},
         "idMappingName": "SGD_ID",
 		"attributes": [
 			{
@@ -1164,7 +1506,10 @@
 		"name": "TAIR",
 		"displayName": "TAIR",
 		"category": "ORG",
-		"uriLink": "https://www.arabidopsis.org/servlets/TairObject?type=locus&name=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.arabidopsis.org/servlets/TairObject?type=locus&name=%id",
+		    "publications": "https://www.arabidopsis.org/servlets/TairObject?type=locus&name=%id"
+		},
 		"attributes": [
 			{
 				"name": "GeneName",
@@ -1176,14 +1521,20 @@
 		"name": "TubercuList",
 		"displayName": "TubercuList",
 		"category": "ORG",
-		"uriLink": "https://mycobrowser.epfl.ch/genes/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://mycobrowser.epfl.ch/genes/%id",
+		    "publications": "https://mycobrowser.epfl.ch/genes/%id"
+		},
         "idMappingName": "TUBERCULIST_ID"
     },
 	{
 		"name": "VGNC",
 		"displayName": "VGNC",
 		"category": "ORG",
-		"uriLink": "https://vertebrate.genenames.org/data/gene-symbol-report/#!/vgnc_id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://vertebrate.genenames.org/data/gene-symbol-report/#!/vgnc_id/%id",
+		    "publications": "https://vertebrate.genenames.org/data/gene-symbol-report/#!/vgnc_id/%id"
+		},
         "idMappingName": "VGNC_ID",
 		"attributes": [
 			{
@@ -1196,7 +1547,10 @@
 		"name": "WormBase",
 		"displayName": "WormBase",
 		"category": "ORG",
-		"uriLink": "https://wormbase.org/db/seq/protein?name=%id;class=CDS ",
+		"uriLinks": {
+		    "uniprotKb": "https://wormbase.org/db/seq/protein?name=%id;class=CDS ",
+		    "publications": "https://wormbase.org/db/seq/protein?name=%id;class=CDS "
+		},
         "idMappingName": "WORMBASE_ID",
 		"attributes": [
 			{
@@ -1218,7 +1572,10 @@
 		"name": "Xenbase",
 		"displayName": "Xenbase",
 		"category": "ORG",
-		"uriLink": "https://www.xenbase.org/gene/showgene.do?method=display&geneId=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.xenbase.org/gene/showgene.do?method=display&geneId=%id",
+		    "publications": "https://www.xenbase.org/gene/showgene.do?method=display&geneId=%id"
+		},
         "idMappingName": "XENBASE_ID",
 		"attributes": [		
 			{	"name": "GeneName",
@@ -1230,7 +1587,10 @@
 		"name": "ZFIN",
 		"displayName": "ZFIN",
 		"category": "ORG",
-		"uriLink": "https://zfin.org/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://zfin.org/%id",
+		    "publications": "https://zfin.org/%id"
+		},
         "idMappingName": "ZFIN_ID",
 		"attributes": [		
 			{	"name": "GeneName",
@@ -1244,7 +1604,10 @@
 		"category": "ORG",
 		"implicit": true,
 		"linkedReason": "GN:KIAAnnnn, Human Entries, can be multiple",
-		"uriLink": "https://www.kazusa.or.jp/huge/gfpage/%gene"
+		"uriLinks": {
+		    "uniprotKb": "https://www.kazusa.or.jp/huge/gfpage/%gene",
+		    "publications": "https://www.kazusa.or.jp/huge/gfpage/%gene"
+		}
 	},
 	{
 		"name": "Rouge",
@@ -1252,14 +1615,20 @@
 		"category": "ORG",
 		"implicit": true,
 		"linkedReason": "GN:KIAAnnnn, Mouse Entries, can be multiple",
-		"uriLink": "https://www.kazusa.or.jp/rouge/gfpage/%gene"
+		"uriLinks": {
+		    "uniprotKb": "https://www.kazusa.or.jp/rouge/gfpage/%gene",
+		    "publications": "https://www.kazusa.or.jp/rouge/gfpage/%gene"
+		}
 	},
 	
 	{
 		"name": "eggNOG",
 		"displayName": "eggNOG",
 		"category": "PLG",
-		"uriLink": "http://eggnog.embl.de/search/ogs/%id",
+		"uriLinks": {
+		    "uniprotKb": "http://eggnog.embl.de/search/ogs/%id",
+		    "publications": "http://eggnog.embl.de/search/ogs/%id"
+		},
         "idMappingName": "EGGNOG_ID",
 		"attributes": [		
 			{	"name": "ToxonomicScope",
@@ -1271,27 +1640,39 @@
 		"name": "GeneTree",
 		"displayName": "GeneTree",
 		"category": "PLG",
-		"uriLink": "https://www.ensemblgenomes.org/id-genetree/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ensemblgenomes.org/id-genetree/%id",
+		    "publications": "https://www.ensemblgenomes.org/id-genetree/%id"
+		},
         "idMappingName": "GENETREE_ID"
     },
 	{
 		"name": "HOGENOM",
 		"displayName": "HOGENOM",
 		"category": "PLG",
-		"uriLink": "http://hogenom.univ-lyon1.fr/query_sequence?seq=%primaryAccession",
+		"uriLinks": {
+		    "uniprotKb": "http://hogenom.univ-lyon1.fr/query_sequence?seq=%primaryAccession",
+		    "publications": "http://hogenom.univ-lyon1.fr/query_sequence?seq=%primaryAccession"
+		},
         "idMappingName": "HOGENOM_ID"
 	},
 	{
 		"name": "InParanoid",
 		"displayName": "InParanoid",
 		"category": "PLG",
-		"uriLink": "https://inparanoidb.sbc.su.se/orthologs/%id&1/"
+		"uriLinks": {
+		    "uniprotKb": "https://inparanoidb.sbc.su.se/orthologs/%id&1/",
+		    "publications": "https://inparanoidb.sbc.su.se/orthologs/%id&1/"
+		}
 	},
 	{
 		"name": "OMA",
 		"displayName": "OMA",
 		"category": "PLG",
-		"uriLink": "https://omabrowser.org/oma/group/%primaryAccession",
+		"uriLinks": {
+		    "uniprotKb": "https://omabrowser.org/oma/group/%primaryAccession",
+		    "publications": "https://omabrowser.org/oma/group/%primaryAccession"
+		},
         "idMappingName": "OMA_ID",
 		"attributes": [		
 			{	"name": "Fingerprint",
@@ -1303,27 +1684,39 @@
 		"name": "OrthoDB",
 		"displayName": "OrthoDB",
 		"category": "PLG",
-		"uriLink": "https://www.orthodb.org/?gene=%primaryAccession",
+		"uriLinks": {
+		    "uniprotKb": "https://www.orthodb.org/?gene=%primaryAccession",
+		    "publications": "https://www.orthodb.org/?gene=%primaryAccession"
+		},
         "idMappingName": "ORTHODB_ID"
     },
 	{
 		"name": "PhylomeDB",
 		"displayName": "PhylomeDB",
 		"category": "PLG",
-		"uriLink": "https://phylomedb.org/search_phylome/?seqid=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://phylomedb.org/search_phylome/?seqid=%id",
+		    "publications": "https://phylomedb.org/search_phylome/?seqid=%id"
+		}
 	},
 	{
 		"name": "BioCyc",
 		"displayName": "BioCyc",
 		"category": "EAP",
-		"uriLink": "https://biocyc.org/getid?id=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://biocyc.org/getid?id=%id",
+		    "publications": "https://biocyc.org/getid?id=%id"
+		},
         "idMappingName": "BIOCYC_ID"
 	},
 	{
 		"name": "BRENDA",
 		"displayName": "BRENDA",
 		"category": "EAP",
-		"uriLink": "https://www.brenda-enzymes.org/enzyme.php?ecno=%id&UniProtAcc=%primaryAccession&OrganismID=%OrganismId",
+		"uriLinks": {
+		    "uniprotKb": "https://www.brenda-enzymes.org/enzyme.php?ecno=%id&UniProtAcc=%primaryAccession&OrganismID=%OrganismId",
+		    "publications": "https://www.brenda-enzymes.org/enzyme.php?ecno=%id&UniProtAcc=%primaryAccession&OrganismID=%OrganismId"
+		},
 		"attributes": [		
 			{	"name": "OrganismId",
 				"xmlTag":"organism ID"		
@@ -1334,7 +1727,10 @@
 		"name": "Reactome",
 		"displayName": "Reactome",
 		"category": "EAP",
-		"uriLink": "https://reactome.org/PathwayBrowser/#%id&FLG=%primaryAccession",
+		"uriLinks": {
+		    "uniprotKb": "https://reactome.org/PathwayBrowser/#%id&FLG=%primaryAccession",
+		    "publications": "https://reactome.org/content/detail/%s"
+		},
         "idMappingName": "REACTOME_ID",
 		"attributes": [		
 			{	"name": "PathwayName",
@@ -1346,25 +1742,37 @@
 		"name": "SABIO-RK",
 		"displayName": "SABIO-RK",
 		"category": "EAP",
-		"uriLink": "https://sabiork.h-its.org/newSearch?q=UniProtKB_AC:%id"
+		"uriLinks": {
+		    "uniprotKb": "https://sabiork.h-its.org/newSearch?q=UniProtKB_AC:%id",
+		    "publications": "https://sabiork.h-its.org/newSearch?q=UniProtKB_AC:%id"
+		}
 	},
 	{
 		"name": "SignaLink",
 		"displayName": "SignaLink",
 		"category": "EAP",
-		"uriLink": "http://signalink.org/protein/%id"
+		"uriLinks": {
+		    "uniprotKb": "http://signalink.org/protein/%id",
+		    "publications": "http://signalink.org/protein/%id"
+		}
 	},
 	{
 		"name": "SIGNOR",
 		"displayName": "SIGNOR",
 		"category": "EAP",
-		"uriLink": "https://signor.uniroma2.it/relation_result.php?id=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://signor.uniroma2.it/relation_result.php?id=%id",
+		    "publications": "https://signor.uniroma2.it/relation_result.php?id=%id"
+		}
 	},
 	{
 		"name": "UniPathway",
 		"displayName": "UniPathway",
 		"category": "EAP",
-		"uriLink": "",
+		"uriLinks": {
+		    "uniprotKb": "",
+		    "publications": ""
+		},
         "idMappingName": "UNIPATHWAY_ID",
 		"attributes": [		
 			{	"name": "RectionId",
@@ -1377,7 +1785,10 @@
 		"name": "PlantReactome",
 		"displayName": "PlantReactome",
 		"category": "EAP",
-		"uriLink": "https://plantreactome.gramene.org/PathwayBrowser/#/%id&FLG=%primaryAccession",
+		"uriLinks": {
+		    "uniprotKb": "https://plantreactome.gramene.org/PathwayBrowser/#/%id&FLG=%primaryAccession",
+		    "publications": "https://plantreactome.gramene.org/PathwayBrowser/#/%id&FLG=%primaryAccession"
+		},
         "idMappingName": "PLANT_REACTOME_ID",
 		"attributes": [		
 			{	"name": "pathwayName",
@@ -1392,14 +1803,20 @@
 		"category": "EAP",
 		"implicit": true,
 		"linkedReason": "DE:EC",
-		"uriLink": "https://enzyme.expasy.org/EC/%ec"		
+		"uriLinks": {
+		    "uniprotKb": "https://enzyme.expasy.org/EC/%ec",
+		    "publications": "https://enzyme.expasy.org/EC/%ec"
+		}
 	},
 	
 	{
 		"name": "ChiTaRS",
 		"displayName": "ChiTaRS",
 		"category": "MISC",
-		"uriLink": "http://biosrv.org/chmb/search?GEN=%id",
+		"uriLinks": {
+		    "uniprotKb": "http://biosrv.org/chmb/search?GEN=%id",
+		    "publications": "http://biosrv.org/chmb/search?GEN=%id"
+		},
         "idMappingName": "CHITARS_ID",
 		"attributes": [		
 			{	"name": "OrganismName",
@@ -1411,13 +1828,19 @@
 		"name": "EvolutionaryTrace",
 		"displayName": "EvolutionaryTrace",
 		"category": "MISC",
-		"uriLink": "https://evolution.lichtargelab.org/cgi-bin/report_maker_ls/uniprotTraceServerResults.pl?identifier=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://evolution.lichtargelab.org/cgi-bin/report_maker_ls/uniprotTraceServerResults.pl?identifier=%id",
+		    "publications": "https://evolution.lichtargelab.org/cgi-bin/report_maker_ls/uniprotTraceServerResults.pl?identifier=%id"
+		}
 	},
 	{
 		"name": "Agora",
 		"displayName": "Agora",
 		"category": "MISC",
-		"uriLink": "https://agora.adknowledgeportal.org/genes/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://agora.adknowledgeportal.org/genes/%id",
+		    "publications": "https://agora.adknowledgeportal.org/genes/%id"
+		},
 		"attributes": [
 			{	"name": "NominatedTarget",
 				"xmlTag":"nominated target"
@@ -1428,34 +1851,49 @@
 		"name": "GeneWiki",
 		"displayName": "GeneWiki",
 		"category": "MISC",
-		"uriLink": "https://en.wikipedia.org/wiki/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://en.wikipedia.org/wiki/%id",
+		    "publications": "https://en.wikipedia.org/wiki/%id"
+		},
         "idMappingName": "GENEWIKI_ID"
 	},
 	{
 		"name": "GenomeRNAi",
 		"displayName": "GenomeRNAi",
 		"category": "MISC",
-		"uriLink": "http://genomernai.org/genedetails/%id",
+		"uriLinks": {
+		    "uniprotKb": "http://genomernai.org/genedetails/%id",
+		    "publications": "http://genomernai.org/genedetails/%id"
+		},
         "idMappingName": "GENOMERNAI_ID"
     },
 	{
 		"name": "PHI-base",
 		"displayName": "PHI-base",
 		"category": "MISC",
-		"uriLink": "http://www.phi-base.org/searchFacet.htm?queryTerm=%id",
+		"uriLinks": {
+		    "uniprotKb": "http://www.phi-base.org/searchFacet.htm?queryTerm=%id",
+		    "publications": "http://www.phi-base.org/searchFacet.htm?queryTerm=%id"
+		},
 		"idMappingName": "PHI_BASE_ID"
 	},
 	{
 		"name": "PRO",
 		"displayName": "PRO",
 		"category": "MISC",
-		"uriLink": "https://proconsortium.org/cgi-bin/entry_pro?id=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://proconsortium.org/cgi-bin/entry_pro?id=%id",
+		    "publications": "https://proconsortium.org/cgi-bin/entry_pro?id=%id"
+		}
 	},
 	{
 		"name": "Bgee",
 		"displayName": "Bgee",
 		"category": "GEP",
-		"uriLink": "https://www.bgee.org/gene/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.bgee.org/gene/%id",
+		    "publications": "https://www.bgee.org/gene/%id"
+		},
 		"attributes": [		
 			{	"name": "ExpressionPatterns",
 				"xmlTag":"expression patterns"			
@@ -1466,20 +1904,29 @@
 		"name": "CleanEx",
 		"displayName": "CleanEx",
 		"category": "GEP",
-		"uriLink": "https://cleanex.vital-it.ch/cgi-bin/get_doc?db=cleanex&format=nice&entry=%id"	
+		"uriLinks": {
+		    "uniprotKb": "https://cleanex.vital-it.ch/cgi-bin/get_doc?db=cleanex&format=nice&entry=%id",
+		    "publications": "https://cleanex.vital-it.ch/cgi-bin/get_doc?db=cleanex&format=nice&entry=%id"
+		}
 	},
 	{
 		"name": "CollecTF",
 		"displayName": "CollecTF",
 		"category": "GEP",
-		"uriLink": "http://www.collectf.org/%id",
+		"uriLinks": {
+		    "uniprotKb": "http://www.collectf.org/%id",
+		    "publications": "http://www.collectf.org/%id"
+		},
         "idMappingName": "COLLECTF_ID"
 	},
 	{
 		"name": "ExpressionAtlas",
 		"displayName": "ExpressionAtlas",
 		"category": "GEP",
-		"uriLink": "https://www.ebi.ac.uk/gxa/query?geneQuery=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/gxa/query?geneQuery=%id",
+		    "publications": "https://www.ebi.ac.uk/gxa/query?geneQuery=%id"
+		},
 		"attributes": [		
 			{	"name": "ExpressionPatterns",
 				"xmlTag":"expression patterns"			
@@ -1490,13 +1937,19 @@
 		"name": "AbasyAtlas",
 		"displayName": "AbasyAtlas",
 		"category": "GEP",
-		"uriLink": "https://abasy.ccg.unam.mx/details?uniprot=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://abasy.ccg.unam.mx/details?uniprot=%id",
+		    "publications": "https://abasy.ccg.unam.mx/details?uniprot=%id"
+		}
 	},
 	{
 		"name": "AntiFam",
 		"displayName": "AntiFam",
 		"category": "FMD",
-		"uriLink": "https://www.ebi.ac.uk/interpro/entry/antifam/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/interpro/entry/antifam/%id",
+		    "publications": "https://www.ebi.ac.uk/interpro/entry/antifam/%id"
+		},
 		"attributes": [
 			{	"name": "EntryName",
 				"xmlTag":"entry name"
@@ -1507,7 +1960,10 @@
 		"name": "CDD",
 		"displayName": "CDD",
 		"category": "FMD",
-		"uriLink": "https://www.ncbi.nlm.nih.gov/Structure/cdd/cddsrv.cgi?uid=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ncbi.nlm.nih.gov/Structure/cdd/cddsrv.cgi?uid=%id",
+		    "publications": "https://www.ncbi.nlm.nih.gov/Structure/cdd/cddsrv.cgi?uid=%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1521,7 +1977,10 @@
 		"name": "FunFam",
 		"displayName": "FunFam",
 		"category": "FMD",
-		"uriLink": "https://www.cathdb.info/version/latest/funfam/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.cathdb.info/version/latest/funfam/%id",
+		    "publications": "https://www.cathdb.info/version/latest/funfam/%id"
+		},
 		"attributes": [
 			{	"name": "EntryName",
 				"xmlTag":"entry name"
@@ -1535,7 +1994,10 @@
 		"name": "Gene3D",
 		"displayName": "Gene3D",
 		"category": "FMD",
-		"uriLink": "https://www.cathdb.info/superfamily/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.cathdb.info/superfamily/%id",
+		    "publications": "https://www.cathdb.info/superfamily/%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1549,7 +2011,10 @@
 		"name": "HAMAP",
 		"displayName": "HAMAP",
 		"category": "FMD",
-		"uriLink": "https://hamap.expasy.org/signature/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://hamap.expasy.org/signature/%id",
+		    "publications": "https://hamap.expasy.org/signature/%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1563,14 +2028,20 @@
 		"name": "IDEAL",
 		"displayName": "IDEAL",
 		"category": "FMD",
-		"uriLink": "https://www.ideal-db.org/ideal.php?id=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ideal-db.org/ideal.php?id=%id",
+		    "publications": "https://www.ideal-db.org/ideal.php?id=%id"
+		},
 		"idMappingName": "IDEAL_ID"
 	},
 	{
 		"name": "InterPro",
 		"displayName": "InterPro",
 		"category": "FMD",
-		"uriLink": "https://www.ebi.ac.uk/interpro/entry/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/interpro/entry/%id",
+		    "publications": "https://www.ebi.ac.uk/interpro/entry/%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1581,7 +2052,10 @@
 		"name": "PANTHER",
 		"displayName": "PANTHER",
 		"category": "FMD",
-		"uriLink": "https://www.pantherdb.org/panther/family.do?clsAccession=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.pantherdb.org/panther/family.do?clsAccession=%id",
+		    "publications": "https://www.pantherdb.org/panther/family.do?clsAccession=%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1595,7 +2069,10 @@
 		"name": "Pfam",
 		"displayName": "Pfam",
 		"category": "FMD",
-		"uriLink": "https://www.ebi.ac.uk/interpro/entry/pfam/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/interpro/entry/pfam/%id",
+		    "publications": "https://www.ebi.ac.uk/interpro/entry/pfam/%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1609,7 +2086,10 @@
 		"name": "PIRSF",
 		"displayName": "PIRSF",
 		"category": "FMD",
-		"uriLink": "https://www.ebi.ac.uk/interpro/entry/pirsf/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/interpro/entry/pirsf/%id",
+		    "publications": "https://www.ebi.ac.uk/interpro/entry/pirsf/%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1623,7 +2103,10 @@
 		"name": "PRINTS",
 		"displayName": "PRINTS",
 		"category": "FMD",
-		"uriLink": "https://www.ebi.ac.uk/interpro/entry/prints/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/interpro/entry/prints/%id",
+		    "publications": "https://www.ebi.ac.uk/interpro/entry/prints/%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1634,7 +2117,10 @@
 		"name": "SFLD",
 		"displayName": "SFLD",
 		"category": "FMD",
-		"uriLink": "https://www.ebi.ac.uk/interpro/entry/sfld/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/interpro/entry/sfld/%id",
+		    "publications": "https://www.ebi.ac.uk/interpro/entry/sfld/%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1648,7 +2134,10 @@
 		"name": "SMART",
 		"displayName": "SMART",
 		"category": "FMD",
-		"uriLink": "https://smart.embl.de/smart/do_annotation.pl?DOMAIN=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://smart.embl.de/smart/do_annotation.pl?DOMAIN=%id",
+		    "publications": "https://smart.embl.de/smart/do_annotation.pl?DOMAIN=%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1662,7 +2151,10 @@
 		"name": "SUPFAM",
 		"displayName": "SUPFAM",
 		"category": "FMD",
-		"uriLink": "https://supfam.org/SUPERFAMILY/cgi-bin/scop.cgi?ipid=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://supfam.org/SUPERFAMILY/cgi-bin/scop.cgi?ipid=%id",
+		    "publications": "https://supfam.org/SUPERFAMILY/cgi-bin/scop.cgi?ipid=%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1676,7 +2168,10 @@
 		"name": "NCBIfam",
 		"displayName": "NCBIfam",
 		"category": "FMD",
-		"uriLink": "https://www.ncbi.nlm.nih.gov/genome/annotation_prok/evidence/%id/",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ncbi.nlm.nih.gov/genome/annotation_prok/evidence/%id/",
+		    "publications": "https://www.ncbi.nlm.nih.gov/genome/annotation_prok/evidence/%id/"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1690,7 +2185,10 @@
 		"name": "PROSITE",
 		"displayName": "PROSITE",
 		"category": "FMD",
-		"uriLink": "https://prosite.expasy.org/doc/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://prosite.expasy.org/doc/%id",
+		    "publications": "https://prosite.expasy.org/doc/%id"
+		},
 		"attributes": [		
 			{	"name": "EntryName",
 				"xmlTag":"entry name"			
@@ -1704,7 +2202,10 @@
 		"name": "DisProt",
 		"displayName": "DisProt",
 		"category": "FMD",
-		"uriLink": "https://disprot.org/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://disprot.org/%id",
+		    "publications": "https://disprot.org/%id"
+		},
         "idMappingName": "DISPROT_ID"
 	},
 	
@@ -1714,13 +2215,19 @@
 		"category": "FMD",
 		"implicit": true,
 		"linkedReason": "All UniProtKB entries",
-		"uriLink": "https://mobidb.bio.unipd.it/entries/%primaryAccession"
+		"uriLinks": {
+		    "uniprotKb": "https://mobidb.bio.unipd.it/entries/%primaryAccession",
+		    "publications": "https://mobidb.bio.unipd.it/entries/%primaryAccession"
+		}
 	},
 	{
 		"name": "GO",
 		"displayName": "GO",
 		"category": "OTG",
-		"uriLink": "https://www.ebi.ac.uk/QuickGO/term/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/QuickGO/term/%id",
+		    "publications": "https://www.ebi.ac.uk/QuickGO/term/%id"
+		},
 		"attributes": [		
 			{	"name": "GoTerm",
 				"xmlTag":"term"			
@@ -1737,7 +2244,10 @@
 		"name": "Proteomes",
 		"displayName": "Proteomes",
 		"category": "PRM",
-		"uriLink": "https://www.uniprot.org/proteomes/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.uniprot.org/proteomes/%id",
+		    "publications": "https://www.uniprot.org/proteomes/%id"
+		},
 		"attributes": [		
 			{	"name": "Component",
 				"xmlTag":"component"			
@@ -1748,13 +2258,19 @@
 		"name": "PathwayCommons",
 		"displayName": "PathwayCommons",
 		"category": "EAP",
-		"uriLink": "https://apps.pathwaycommons.org/search?q=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://apps.pathwaycommons.org/search?q=%id",
+		    "publications": "https://apps.pathwaycommons.org/search?q=%id"
+		}
 	},
 	{
 		"name": "Pharos",
 		"displayName": "Pharos",
 		"category": "MISC",
-		"uriLink": "https://pharos.nih.gov/targets/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://pharos.nih.gov/targets/%id",
+		    "publications": "https://pharos.nih.gov/targets/%id"
+		},
         "attributes": [
           {
             "name": "DevelopmentLevel",
@@ -1766,19 +2282,28 @@
 		"name": "DrugCentral",
 		"displayName": "DrugCentral",
 		"category": "CHEMISTRY",
-		"uriLink": "https://drugcentral.org/target/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://drugcentral.org/target/%id",
+		    "publications": "https://drugcentral.org/target/%id"
+		}
 	},
 	{
 		"name": "ChEBI",
 		"displayName": "ChEBI",
 		"category": "CHEMISTRY",
-		"uriLink": "https://www.ebi.ac.uk/chebi/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/chebi/%id",
+		    "publications": "https://www.ebi.ac.uk/chebi/%id"
+		}
 	},
 	{
 		"name": "ABCD",
 		"displayName": "ABCD",
 		"category": "PAM",
-		"uriLink": "https://web.expasy.org/cgi-bin/abcd/search_abcd.pl?input=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://web.expasy.org/cgi-bin/abcd/search_abcd.pl?input=%id",
+		    "publications": "https://web.expasy.org/cgi-bin/abcd/search_abcd.pl?input=%id"
+		},
         "attributes": [
           {
             "name": "antibodies",
@@ -1790,7 +2315,10 @@
 		"name": "Antibodypedia",
 		"displayName": "Antibodypedia",
 		"category": "PAM",
-		"uriLink": "https://antibodypedia.com/gene/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://antibodypedia.com/gene/%id",
+		    "publications": "https://antibodypedia.com/gene/%id"
+		},
 		"attributes": [		
 			{	"name": "antibodies",
 				"xmlTag": "antibodies"			
@@ -1801,7 +2329,10 @@
 		"name": "CPTC",
 		"displayName": "CPTC",
 		"category": "PAM",
-		"uriLink": "https://antibodies.cancer.gov/uniprot/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://antibodies.cancer.gov/uniprot/%id",
+		    "publications": "https://antibodies.cancer.gov/uniprot/%id"
+		},
 		"attributes": [		
 			{	"name": "antibodies",
 				"xmlTag": "antibodies"			
@@ -1812,7 +2343,10 @@
 		"name": "RNAct",
 		"displayName": "RNAct",
 		"category": "MISC",
-		"uriLink": " https://rnact.tartaglialab.com/protein?query=%id",
+		"uriLinks": {
+		    "uniprotKb": " https://rnact.tartaglialab.com/protein?query=%id",
+		    "publications": " https://rnact.tartaglialab.com/protein?query=%id"
+		},
 		"attributes": [		
 			{	"name": "moleculeType",
 				"xmlTag": "molecule type"
@@ -1823,7 +2357,10 @@
 		"name": "BioGRID-ORCS",
 		"displayName": "BioGRID-ORCS",
 		"category": "MISC",
-		"uriLink": "https://orcs.thebiogrid.org/Gene/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://orcs.thebiogrid.org/Gene/%id",
+		    "publications": "https://orcs.thebiogrid.org/Gene/%id"
+		},
 		"attributes": [		
 			{	"name": "hits",
 				"xmlTag": "hits"			
@@ -1834,80 +2371,116 @@
       "name": "AlphaFoldDB",
       "displayName": "AlphaFoldDB",
       "category": "3DS",
-      "uriLink": "https://alphafold.ebi.ac.uk/entry/%id"
+      "uriLinks": {
+          "uniprotKb": "https://alphafold.ebi.ac.uk/entry/%id",
+          "publications": "https://alphafold.ebi.ac.uk/entry/%id"
+      }
     },
 	{
 		"name": "eMIND",
 		"displayName": "eMIND",
 		"category": "MISC",
-		"uriLink": "https://research.bioinformatics.udel.edu/emind/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://research.bioinformatics.udel.edu/emind/%id",
+		    "publications": "https://research.bioinformatics.udel.edu/emind/%id"
+		},
 		"type": "internal"
 	},
 	{
 		"name":"PGenN",
 		"displayName":"PGenN",
 		"category":"MISC",
-		"uriLink":"https://research.bioinformatics.udel.edu/itextmine/pgenn/doc/pgenn/medline/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://research.bioinformatics.udel.edu/itextmine/pgenn/doc/pgenn/medline/%id",
+		    "publications": "https://research.bioinformatics.udel.edu/itextmine/pgenn/doc/pgenn/medline/%id"
+		},
 		"type":"internal"
 	},
 	{
 		"name":"Alzforum",
 		"displayName":"Alzforum",
 		"category":"GVD",
-		"uriLink":"https://www.alzforum.org/node/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.alzforum.org/node/%id",
+		    "publications": "https://www.alzforum.org/node/%id"
+		},
 		"type":"internal"
 	},
 	{
 		"name":"GeneRIF",
 		"displayName":"GeneRIF",
 		"category":"SEQ",
-		"uriLink":"https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=%id",
+		    "publications": "https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=%id"
+		},
 		"type":"internal"
 	},
 	{
 		"name":"IC4R",
 		"displayName":"IC4R",
 		"category":"ORG",
-		"uriLink":"https://ngdc.cncb.ac.cn/ic4r/osGene/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://ngdc.cncb.ac.cn/ic4r/osGene/%id",
+		    "publications": "https://ngdc.cncb.ac.cn/ic4r/osGene/%id"
+		},
 		"type":"internal"
 	},
 	{
 		"name":"ORCID",
 		"displayName":"ORCID",
 		"category":"MISC",
-		"uriLink":"https://orcid.org/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://orcid.org/%id",
+		    "publications": "https://orcid.org/%id"
+		},
 		"type":"internal"
 	},
 	{
 		"name":"PubTator",
 		"displayName":"PubTator",
 		"category":"MISC",
-		"uriLink":"https://www.ncbi.nlm.nih.gov/research/pubtator/?query=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.ncbi.nlm.nih.gov/research/pubtator/?query=%id",
+		    "publications": "https://www.ncbi.nlm.nih.gov/research/pubtator/?query=%id"
+		},
 		"type":"internal"
 	},
 	{
 		"name":"EMDB",
 		"displayName":"EMDB",
 		"category":"3DS",
-		"uriLink":"https://www.ebi.ac.uk/emdb/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://www.ebi.ac.uk/emdb/%id",
+		    "publications": "https://www.ebi.ac.uk/emdb/%id"
+		}
 	},
 	{
 		"name":"MDposit",
 		"displayName":"MDposit",
 		"category":"3DS",
-		"uriLink":"https://mdposit.mddbr.eu/#/pointer?ref=proteins&id=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://mdposit.mddbr.eu/#/pointer?ref=proteins&id=%id",
+		    "publications": "https://mdposit.mddbr.eu/#/pointer?ref=proteins&id=%id"
+		}
 	},
 	{
 		"name":"MDRepo",
 		"displayName":"MDRepo",
 		"category":"3DS",
-		"uriLink":"https://mdrepo.org/uniprot/view/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://mdrepo.org/uniprot/view/%id",
+		    "publications": "https://mdrepo.org/uniprot/view/%id"
+		}
 	},
 	{
 		"name":"JaponicusDB",
 		"displayName":"JaponicusDB",
 		"category":"ORG",
-		"uriLink":"https://www.japonicusdb.org/gene/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.japonicusdb.org/gene/%id",
+		    "publications": "https://www.japonicusdb.org/gene/%id"
+		},
 		"attributes": [
 			{	"name": "GeneDesignation",
 				"xmlTag": "gene designation"
@@ -1918,7 +2491,10 @@
 		"name":"CD-CODE",
 		"displayName":"CD-CODE",
 		"category":"MISC",
-		"uriLink":"https://cd-code.org/condensate/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://cd-code.org/condensate/%id",
+		    "publications": "https://cd-code.org/condensate/%id"
+		},
 		"attributes" : [
 			{
 				"name": "EntryName",
@@ -1930,7 +2506,10 @@
 		"name":"FunCoup",
 		"displayName":"FunCoup",
 		"category":"PPI",
-		"uriLink":"https://funcoup.org/uniprot/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://funcoup.org/uniprot/%id",
+		    "publications": "https://funcoup.org/uniprot/%id"
+		},
 		"attributes" : [
 			{
 				"name": "Number of interactors",
@@ -1942,7 +2521,10 @@
 		"name":"PAN-GO",
 		"displayName":"PAN-GO",
 		"category":"PLG",
-		"uriLink":"https://functionome.geneontology.org/gene/UniProtKB:%id",
+		"uriLinks": {
+		    "uniprotKb": "https://functionome.geneontology.org/gene/UniProtKB:%id",
+		    "publications": "https://functionome.geneontology.org/gene/UniProtKB:%id"
+		},
 		"attributes" : [
 			{
 				"name": "Number of GO annotations",
@@ -1954,7 +2536,10 @@
 		"name":"CARD",
 		"displayName":"CARD",
 		"category":"PFAM",
-		"uriLink":"https://card.mcmaster.ca/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://card.mcmaster.ca/%id",
+		    "publications": "https://card.mcmaster.ca/%id"
+		},
 		"attributes" : [
 			{
 				"name": "CARD short name",
@@ -1975,7 +2560,10 @@
 		"name":"STRENDA-DB",
 		"displayName":"STRENDA-DB",
 		"category":"EAP",
-		"uriLink":"https://beilstein-strenda-db.org/strenda/public/doiQuery.xhtml?doi=10.22011/strenda_db.%id",
+		"uriLinks": {
+		    "uniprotKb": "https://beilstein-strenda-db.org/strenda/public/doiQuery.xhtml?doi=10.22011/strenda_db.%id",
+		    "publications": "https://beilstein-strenda-db.org/strenda/public/doiQuery.xhtml?doi=10.22011/strenda_db.%id"
+		},
 		"attributes" : [
 			{
 				"name": "ExperimentDescription",
@@ -1987,7 +2575,10 @@
 		"name": "YCharOS",
 		"displayName": "YCharOS",
 		"category": "PAM",
-		"uriLink": "https://f1000research.com/gateways/ycharos?selectedDomain=&n0=text&o0=&v0=%id",
+		"uriLinks": {
+		    "uniprotKb": "https://f1000research.com/gateways/ycharos?selectedDomain=&n0=text&o0=&v0=%id",
+		    "publications": "https://f1000research.com/gateways/ycharos?selectedDomain=&n0=text&o0=&v0=%id"
+		},
 		"attributes": [
 			{
 				"name": "antibodies",
@@ -2000,20 +2591,29 @@
 		"displayName": "MedGen",
 		"category": "MISC",
 		"uniProtDataTypes":  "DISEASE",
-		"uriLink": "https://www.ncbi.nlm.nih.gov/medgen/%id"
+		"uriLinks": {
+		    "uniprotKb": "https://www.ncbi.nlm.nih.gov/medgen/%id",
+		    "publications": "https://www.ncbi.nlm.nih.gov/medgen/%id"
+		}
 	},
 	{
 		"name": "MeSH",
 		"displayName": "MeSH",
 		"category": "MISC",
 		"uniProtDataTypes":  "DISEASE",
-		"uriLink": "https://meshb.nlm.nih.gov/record/ui?ui=%id"
+		"uriLinks": {
+		    "uniprotKb": "https://meshb.nlm.nih.gov/record/ui?ui=%id",
+		    "publications": "https://meshb.nlm.nih.gov/record/ui?ui=%id"
+		}
 	},
 	{
 		"name": "CIViC",
 		"displayName": "CIViC",
 		"category": "ORG",
-		"uriLink": "https://civicdb.org/links/entrez_id/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://civicdb.org/links/entrez_id/%id",
+		    "publications": "https://civicdb.org/links/entrez_id/%id"
+		},
 		"attributes" : [
 			{
 				"name": "Number of evidences",

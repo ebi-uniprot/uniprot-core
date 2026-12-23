@@ -519,13 +519,14 @@ class PropertyObject implements Property, Serializable {
     }
 
     /**
-     * Get the JSONObject value associated with a key.
+     * Get the object property associated with a key.
      *
      * @param key A key string.
      * @return A JSONObject which is the value.
      * @throws PropertyException if the key is not found or if the value is not a JSONObject.
      */
-    PropertyObject getJSONObject(String key) throws PropertyException {
+    @Override
+    public PropertyObject getProperty(String key) throws PropertyException {
         Object object = this.get(key);
         if (object instanceof PropertyObject) {
             return (PropertyObject) object;

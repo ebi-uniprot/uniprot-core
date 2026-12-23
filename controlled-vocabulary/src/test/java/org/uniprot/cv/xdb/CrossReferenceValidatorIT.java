@@ -65,7 +65,7 @@ class CrossReferenceValidatorIT {
                         opType.getName(),
                         opType.getDisplayName(),
                         UniProtDatabaseCategory.CHEMISTRY,
-                        opType.getUriLink(),
+                        opType.getUriLinks(),
                         opType.getAttributes(),
                         false,
                         null,

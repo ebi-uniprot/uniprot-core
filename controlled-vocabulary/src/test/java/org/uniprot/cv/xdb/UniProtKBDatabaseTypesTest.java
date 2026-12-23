@@ -28,7 +28,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("EMBL", opType.getName());
         assertFalse(opType.isImplicit());
         assertEquals(SEQUENCE_DATABASES, opType.getCategory());
-        assertEquals("https://www.ebi.ac.uk/ena/browser/view/%id", opType.getUriLink());
+        assertEquals("https://www.ebi.ac.uk/ena/browser/view/%id", opType.getUriLinks().uniprotKb());
         assertEquals(3, opType.getAttributes().size());
         verifyAttribute(
                 opType.getAttributes().get(0),
@@ -45,7 +45,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("GenBank", opType.getName());
         assertTrue(opType.isImplicit());
         assertEquals(SEQUENCE_DATABASES, opType.getCategory());
-        assertEquals("https://www.ncbi.nlm.nih.gov/protein/%id", opType.getUriLink());
+        assertEquals("https://www.ncbi.nlm.nih.gov/protein/%id", opType.getUriLinks().uniprotKb());
         assertEquals(3, opType.getAttributes().size());
         verifyAttribute(
                 opType.getAttributes().get(0),
@@ -62,7 +62,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("PDB", opType.getName());
         assertEquals("PDB", opType.getDisplayName());
         assertEquals(D3_STRUCTURE_DATABASES, opType.getCategory());
-        assertEquals("https://www.ebi.ac.uk/pdbe-srv/view/entry/%id", opType.getUriLink());
+        assertEquals("https://www.ebi.ac.uk/pdbe-srv/view/entry/%id", opType.getUriLinks().uniprotKb());
         assertEquals(3, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "Method", "method", null);
         verifyAttribute(opType.getAttributes().get(1), "Resolution", "resolution", null);
@@ -76,7 +76,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("ComplexPortal", opType.getName());
         assertEquals("ComplexPortal", opType.getDisplayName());
         assertEquals(PROTEIN_PROTEIN_INTERACTION_DATABASES, opType.getCategory());
-        assertEquals("https://www.ebi.ac.uk/complexportal/complex/%id", opType.getUriLink());
+        assertEquals("https://www.ebi.ac.uk/complexportal/complex/%id", opType.getUriLinks().uniprotKb());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "EntryName", "entry name", null);
     }
@@ -87,7 +87,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("ChEMBL", opType.getName());
         assertEquals("ChEMBL", opType.getDisplayName());
         assertEquals(CHEMISTRY, opType.getCategory());
-        assertEquals("https://www.ebi.ac.uk/chembl/target_report_card/%id", opType.getUriLink());
+        assertEquals("https://www.ebi.ac.uk/chembl/target_report_card/%id", opType.getUriLinks().uniprotKb());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "Description", "description", null);
     }
@@ -98,7 +98,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("MoonDB", opType.getName());
         assertEquals("MoonDB", opType.getDisplayName());
         assertEquals(PROTEIN_FAMILY_GROUP_DATABASES, opType.getCategory());
-        assertEquals("http://moondb.hb.univ-amu.fr/protein/%id", opType.getUriLink());
+        assertEquals("http://moondb.hb.univ-amu.fr/protein/%id", opType.getUriLinks().uniprotKb());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "Type", "type", null);
     }
@@ -110,7 +110,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("iPTMnet", opType.getDisplayName());
         assertEquals(PTM_DATABASES, opType.getCategory());
         assertEquals(
-                "https://research.bioinformatics.udel.edu/iptmnet/entry/%id", opType.getUriLink());
+                "https://research.bioinformatics.udel.edu/iptmnet/entry/%id", opType.getUriLinks().uniprotKb());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "Description", "description", null);
     }
@@ -121,7 +121,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("dbSNP", opType.getName());
         assertEquals("dbSNP", opType.getDisplayName());
         assertEquals(GENERIC_VARIATION_DATABASES, opType.getCategory());
-        assertEquals("https://www.ncbi.nlm.nih.gov/snp/%id", opType.getUriLink());
+        assertEquals("https://www.ncbi.nlm.nih.gov/snp/%id", opType.getUriLinks().uniprotKb());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "Description", "description", null);
     }
@@ -140,7 +140,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals(PROTOCOLS_AND_MATERIALS_DATABASES, opType.getCategory());
         assertEquals(
                 "https://dnasu.org/DNASU/AdvancedSearchOptions.do?geneName=%id",
-                opType.getUriLink());
+                opType.getUriLinks().uniprotKb());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "Description", "description", null);
     }
@@ -151,7 +151,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("Ensembl", opType.getName());
         assertEquals("Ensembl", opType.getDisplayName());
         assertEquals(GENOME_ANNOTATION_DATABASES, opType.getCategory());
-        assertEquals("https://www.ensembl.org/id/%id", opType.getUriLink());
+        assertEquals("https://www.ensembl.org/id/%id", opType.getUriLinks().uniprotKb());
         assertEquals(2, opType.getAttributes().size());
         verifyAttribute(
                 opType.getAttributes().get(0),
@@ -173,7 +173,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals(ORGANISM_SPECIFIC_DATABASES, opType.getCategory());
         assertEquals(
                 "https://vertebrate.genenames.org/data/gene-symbol-report/#!/vgnc_id/%id",
-                opType.getUriLink());
+                opType.getUriLinks().uniprotKb());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "GeneName", "gene designation", null);
     }
@@ -187,7 +187,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals(PHYLOGENOMIC_DATABASES, opType.getCategory());
         assertEquals(
                 "http://eggnog.embl.de/search/ogs/%id",
-                opType.getUriLink());
+                opType.getUriLinks().uniprotKb());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "ToxonomicScope", "taxonomic scope", null);
     }
@@ -201,7 +201,10 @@ class UniProtKBDatabaseTypesTest {
         assertEquals(ENZYME_AND_PATHWAY_DATABASES, opType.getCategory());
         assertEquals(
                 "https://reactome.org/PathwayBrowser/#%id&FLG=%primaryAccession",
-                opType.getUriLink());
+                opType.getUriLinks().uniprotKb());
+        assertEquals(
+                "https://reactome.org/content/detail/%s", opType.getUriLinks().publications());
+        assertNotEquals(opType.getUriLinks().uniprotKb(), opType.getUriLinks().publications());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "PathwayName", "pathway name", null);
     }
@@ -212,7 +215,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("ChiTaRS", opType.getName());
         assertEquals("ChiTaRS", opType.getDisplayName());
         assertEquals(MISCELLANEOUS, opType.getCategory());
-        assertEquals("http://biosrv.org/chmb/search?GEN=%id", opType.getUriLink());
+        assertEquals("http://biosrv.org/chmb/search?GEN=%id", opType.getUriLinks().uniprotKb());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "OrganismName", "organism name", null);
     }
@@ -224,7 +227,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("ExpressionAtlas", opType.getName());
         assertEquals("ExpressionAtlas", opType.getDisplayName());
         assertEquals(GENE_EXPRESSION_DATABASES, opType.getCategory());
-        assertEquals("https://www.ebi.ac.uk/gxa/query?geneQuery=%id", opType.getUriLink());
+        assertEquals("https://www.ebi.ac.uk/gxa/query?geneQuery=%id", opType.getUriLinks().uniprotKb());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(
                 opType.getAttributes().get(0), "ExpressionPatterns", "expression patterns", null);
@@ -237,7 +240,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("PIRSF", opType.getDisplayName());
         assertEquals(FAMILY_AND_DOMAIN_DATABASES, opType.getCategory());
         assertEquals(
-                "https://www.ebi.ac.uk/interpro/entry/pirsf/%id", opType.getUriLink());
+                "https://www.ebi.ac.uk/interpro/entry/pirsf/%id", opType.getUriLinks().uniprotKb());
         assertEquals(2, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "EntryName", "entry name", null);
         verifyAttribute(opType.getAttributes().get(1), "MatchStatus", "match status", null);
@@ -249,7 +252,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("GO", opType.getName());
         assertEquals("GO", opType.getDisplayName());
         assertEquals(GENE_ONTOLOGY_DATABASES, opType.getCategory());
-        assertEquals("https://www.ebi.ac.uk/QuickGO/term/%id", opType.getUriLink());
+        assertEquals("https://www.ebi.ac.uk/QuickGO/term/%id", opType.getUriLinks().uniprotKb());
         assertEquals(3, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "GoTerm", "term", null);
         verifyAttribute(opType.getAttributes().get(1), "GoEvidenceType", "evidence", null);
@@ -262,7 +265,7 @@ class UniProtKBDatabaseTypesTest {
         assertEquals("Proteomes", opType.getName());
         assertEquals("Proteomes", opType.getDisplayName());
         Assertions.assertEquals(UniProtDatabaseCategory.PROTEOMES_DATABASES, opType.getCategory());
-        assertEquals("https://www.uniprot.org/proteomes/%id", opType.getUriLink());
+        assertEquals("https://www.uniprot.org/proteomes/%id", opType.getUriLinks().uniprotKb());
         assertEquals(1, opType.getAttributes().size());
         verifyAttribute(opType.getAttributes().get(0), "Component", "component", null);
     }
@@ -331,6 +334,9 @@ class UniProtKBDatabaseTypesTest {
             assertEquals(1, jsonArray.size());
             Property property = jsonArray.get(0);
             assertEquals("EX",  property.getString("name"));
+            var links = UniProtDatabaseTypes.parseUriLinks(property);
+            assertEquals("https://www.external.ac.uk/ena/browser/view/%id", links.uniprotKb());
+            assertEquals("https://www.external.ac.uk/publications/%id", links.publications());
         } finally {
             System.clearProperty(DR_DATABASE_TYPES_LOCATION);
         }
@@ -352,6 +358,14 @@ class UniProtKBDatabaseTypesTest {
         assertEquals(3, diseaseDbTypes.size());
         List<String> dbNames = diseaseDbTypes.stream().map(UniProtDatabaseDetail::getName).toList();
         assertTrue(dbNames.containsAll(List.of("MIM", "MedGen", "MeSH")));
+        assertEquals(
+                "https://www.ncbi.nlm.nih.gov/medgen/%id",
+                diseaseDbTypes.stream()
+                        .filter(db -> db.getName().equals("MedGen"))
+                        .findFirst()
+                        .orElseThrow()
+                        .getUriLinks()
+                        .publications());
     }
 
     @Test

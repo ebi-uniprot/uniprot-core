@@ -3,7 +3,10 @@
 		"name": "EX",
 		"displayName": "External",
 		"category": "SEQ",
-		"uriLink": "https://www.external.ac.uk/ena/browser/view/%id",
+		"uriLinks": {
+		    "uniprotKb": "https://www.external.ac.uk/ena/browser/view/%id",
+		    "publications": "https://www.external.ac.uk/publications/%id"
+		},
 		"attributes": [
 			{
 				"name": "ProteinId",
